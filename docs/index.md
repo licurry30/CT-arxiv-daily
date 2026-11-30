@@ -9,6 +9,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**Primal-dual Line Search for Splitting Algorithms beyond Lipschitz Continuity**|Felipe Atenas et.al.|[2611.37894](https://arxiv.org/abs/2611.37894)|null|
+|**2026-11-27**|**Unrolled iterative reconstruction networks for implicit motion compensation in dynamic nano computed tomography**|Alice Oberacker et.al.|[2611.37321](https://arxiv.org/abs/2611.37321)|null|
+|**2026-11-26**|**LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement**|Arjun Sharma et.al.|[2611.36508](https://arxiv.org/abs/2611.36508)|null|
+|**2026-11-26**|**PULSE: Single-Pass Pixel-Level Uncertainty for Medical Image-to-Image Models with a Beta Output Head**|Noah Sizemore et.al.|[2611.36411](https://arxiv.org/abs/2611.36411)|null|
+|**2026-11-26**|**Clinical Reports Are Not Image Captions**|Ömer Faruk Durugöl et.al.|[2611.36039](https://arxiv.org/abs/2611.36039)|null|
+|**2026-11-26**|**SLUSH: Spatially Consistent 3D Lung Shape Reconstruction from Unaligned 2D Clinical X-Ray**|Martin Rath et.al.|[2611.35961](https://arxiv.org/abs/2611.35961)|null|
+|**2026-11-26**|**Self-Calibrating Gaussian Splatting for Sparse-View Cone-Beam CT under Geometric Misalignment**|Genyuan Zhang et.al.|[2611.35796](https://arxiv.org/abs/2611.35796)|null|
+|**2026-11-26**|**MouseSeg: Open Source 3D Mouse Organ and Tumor CT Segmentation in Under 10 Seconds Without GPUs**|Joseph B. Schulz et.al.|[2611.35548](https://arxiv.org/abs/2611.35548)|null|
+|**2026-11-26**|**FlowSlide-GS: Residual-Guided Periodic Gaussian Transport for 4D CT Reconstruction**|Kangneng Zhou et.al.|[2611.35384](https://arxiv.org/abs/2611.35384)|null|
+|**2026-11-25**|**Toward Realistic Numerical Mouse Phantoms to Enable Virtual Imaging-based Assessment of Preclinical Multispectral Dynamic Contrast-Enhanced Photoacoustic Computed Tomography**|Refik Mert Cam et.al.|[2611.35234](https://arxiv.org/abs/2611.35234)|null|
 |**2026-11-25**|**Angular Interpolation in Sparse-View Low-Dose CT Reconstruction: Placement Effects and Data-Consistency Step-Size Scaling**|Yitian Tang et.al.|[2611.34508](https://arxiv.org/abs/2611.34508)|null|
 |**2026-11-24**|**BreathSplat: Grounding One Smooth Motion in the Breathing Phase for 4D Cone-Beam CT**|Sujong Shin et.al.|[2611.33392](https://arxiv.org/abs/2611.33392)|null|
 |**2026-11-24**|**One, No One and One Hundred Thousand CTs: Testing Anatomical Control in Text-to-CT Generation**|Francesca Pia Panaccione et.al.|[2611.33003](https://arxiv.org/abs/2611.33003)|null|
@@ -963,6 +973,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-26**|**LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement**|Arjun Sharma et.al.|[2611.36508](https://arxiv.org/abs/2611.36508)|null|
+|**2026-11-26**|**FlowSlide-GS: Residual-Guided Periodic Gaussian Transport for 4D CT Reconstruction**|Kangneng Zhou et.al.|[2611.35384](https://arxiv.org/abs/2611.35384)|null|
+|**2026-11-25**|**Discretization-Invariant Unrolled Image Reconstruction with Nemytskii Neural Operators**|Guixian Xu et.al.|[2611.35259](https://arxiv.org/abs/2611.35259)|null|
 |**2026-11-25**|**Angular Interpolation in Sparse-View Low-Dose CT Reconstruction: Placement Effects and Data-Consistency Step-Size Scaling**|Yitian Tang et.al.|[2611.34508](https://arxiv.org/abs/2611.34508)|null|
 |**2026-11-25**|**BGPNP: A Non-Euclidean Gradient Projection Newton Pursuit Method for Sparsity-Constrained Optimization**|Jiawei Chen et.al.|[2611.33802](https://arxiv.org/abs/2611.33802)|null|
 |**2026-11-24**|**Do Not Let the Prior Heal the Anomaly: Selective Anchoring for Detection from Incomplete Measurements**|Nicolas Tricard et.al.|[2611.33331](https://arxiv.org/abs/2611.33331)|null|
@@ -1461,6 +1474,15 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen**|Tao Yu et.al.|[2611.36988](https://arxiv.org/abs/2611.36988)|null|
+|**2026-11-27**|**GROW: Grounding with Long-Term Awareness for Skill-Incremental Robotic Manipulation**|Haozhi Cao et.al.|[2611.36825](https://arxiv.org/abs/2611.36825)|null|
+|**2026-11-27**|**LEvITAS: An Operator-Theoretic Variational model for Generative Modeling and Structured Synthesis**|Lokendra S. Thakur et.al.|[2611.36762](https://arxiv.org/abs/2611.36762)|null|
+|**2026-11-26**|**Groups Shape Futures, Futures Define Groups: Hypothesis-Conditioned Hypergraph Flow Matching for Collective Motion Forecasting**|Rui Gan et.al.|[2611.36455](https://arxiv.org/abs/2611.36455)|null|
+|**2026-11-26**|**Distributed Acoustic Sensing Links Millisecond Lightning-Pulse Charge Transfer to Thunder-Induced Ground Motion**|Heting Hong et.al.|[2611.36280](https://arxiv.org/abs/2611.36280)|null|
+|**2026-11-26**|**Environment Division Multiple Access Assisted Token Communications**|Deqiao Gan et.al.|[2611.36176](https://arxiv.org/abs/2611.36176)|null|
+|**2026-11-26**|**Multimodal LLM-Assisted Optimization for Pinching-Antennas-Enabled ISAC**|Deqiao Gan et.al.|[2611.36122](https://arxiv.org/abs/2611.36122)|null|
+|**2026-11-26**|**Counting Is Easier than Optimizing Exponential Bounds in Ordered Quota Systems**|Ruiqing Yan et.al.|[2611.36034](https://arxiv.org/abs/2611.36034)|null|
+|**2026-11-26**|**Latent Prior GANs: Adversarial Learning for Targeted Generation-Time Decoder Finetuning**|Wenjie Shu et.al.|[2611.35787](https://arxiv.org/abs/2611.35787)|null|
 |**2026-11-25**|**Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models**|Imane Er-rabhi et.al.|[2611.34568](https://arxiv.org/abs/2611.34568)|null|
 |**2026-11-25**|**M $^{2}$ AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation**|Liufan Tan et.al.|[2611.34560](https://arxiv.org/abs/2611.34560)|null|
 |**2026-11-25**|**Hierarchical Semantic Learning for Multimodal Sentiment Analysis with Missing Modalities**|Chunlei Meng et.al.|[2611.34184](https://arxiv.org/abs/2611.34184)|null|
