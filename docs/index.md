@@ -2,13 +2,29 @@
 layout: default
 ---
 
-## Updated on 2026.11.30
+## Updated on 2026.12.03
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**A proof-of-concept simulation study of detector-scattered coincidences for attenuation map estimation in plastic scintillator PET**|Satyam Tiwari et.al.|[2612.04326](https://arxiv.org/abs/2612.04326)|null|
+|**2026-12-02**|**A microstructure-informed continuum model for nonlinear resonant dynamics and slow recovery in granular rock**|Ryley G. Hill et.al.|[2612.04299](https://arxiv.org/abs/2612.04299)|null|
+|**2026-12-02**|**SliceHeads: A Python Package for Benchmarking Classification Heads on Frozen 2D Vision Foundation Model Embeddings for Volumetric Medical Imaging**|Moshe Amitay et.al.|[2612.03422](https://arxiv.org/abs/2612.03422)|null|
+|**2026-12-02**|**High-Resolution and High-Precision CT Reconstruction Using Quantum Annealing under a Limited Qubit Budget**|Ao Wang et.al.|[2612.03117](https://arxiv.org/abs/2612.03117)|null|
+|**2026-12-01**|**TorchBeam: Cone Beam CT projection simulation in PyTorch**|Nikita Moriakov et.al.|[2612.02790](https://arxiv.org/abs/2612.02790)|null|
+|**2026-11-30**|**Survey on FPGAs in Medical Radiology Applications: Challenges, Architectures and Programming Models**|Daniele Passaretti et.al.|[2612.02499](https://arxiv.org/abs/2612.02499)|null|
+|**2026-12-01**|**A generalizable vision-language CT foundation model for real-world clinical utility**|Jiaxin Zhuang et.al.|[2612.02207](https://arxiv.org/abs/2612.02207)|null|
+|**2026-12-01**|**Level-Set-Guided CNN-Based Segmentation of CTPA Scans for Pulmonary Emboli Extraction**|Dimitra-Christina Koutsiou et.al.|[2612.02171](https://arxiv.org/abs/2612.02171)|null|
+|**2026-12-01**|**3D Texture Restoration based Pair-Data Generation for Dental Implant Planning**|Xinquan Yang et.al.|[2612.01256](https://arxiv.org/abs/2612.01256)|null|
+|**2026-12-01**|**Simulation-based evaluation of 4D track reconstruction performance for a prototype time-of-flight ion Computed Tomography setup using Corryvreckan**|Harald Handerkas et.al.|[2612.01185](https://arxiv.org/abs/2612.01185)|null|
+|**2026-12-01**|**Unified Time-Domain Matrix-Pencil Structure of Cell Death and Mutagenesis: One-Target (n-1)-th Root Collapse, Nonrepairable and Spontaneous Cell-Death Extensions, and Multi-Tier Dynamical Validation**|Yuichiro Manabe et.al.|[2612.01031](https://arxiv.org/abs/2612.01031)|null|
+|**2026-12-01**|**Towards AI-Driven High-Fidelity Virtual Colonoscopy through Accurate Colon Lumen Segmentation**|Inês Faria et.al.|[2612.00746](https://arxiv.org/abs/2612.00746)|null|
+|**2026-11-30**|**Deep Image Prior for Ill-Posed CT Reconstruction With Case-Specific and Patch-Group Priors**|Ziyu Shu et.al.|[2611.40192](https://arxiv.org/abs/2611.40192)|null|
+|**2026-11-29**|**Highly accurate population-scale hepato-pancreato-biliary cancer screening with self-evolving trustworthy AI**|Haojun Yu et.al.|[2611.39860](https://arxiv.org/abs/2611.39860)|null|
+|**2026-11-29**|**3D-DIP: Memory-Efficient Full-Volume Deep Image Prior for High-Resolution CT Reconstruction**|Ziyu Shu et.al.|[2611.39298](https://arxiv.org/abs/2611.39298)|null|
+|**2026-11-28**|**PAUSCT: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography**|Gangwon Jeong et.al.|[2611.39080](https://arxiv.org/abs/2611.39080)|null|
 |**2026-11-27**|**Primal-dual Line Search for Splitting Algorithms beyond Lipschitz Continuity**|Felipe Atenas et.al.|[2611.37894](https://arxiv.org/abs/2611.37894)|null|
 |**2026-11-27**|**Unrolled iterative reconstruction networks for implicit motion compensation in dynamic nano computed tomography**|Alice Oberacker et.al.|[2611.37321](https://arxiv.org/abs/2611.37321)|null|
 |**2026-11-26**|**LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement**|Arjun Sharma et.al.|[2611.36508](https://arxiv.org/abs/2611.36508)|null|
@@ -973,6 +989,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**High-Resolution and High-Precision CT Reconstruction Using Quantum Annealing under a Limited Qubit Budget**|Ao Wang et.al.|[2612.03117](https://arxiv.org/abs/2612.03117)|null|
+|**2026-12-02**|**Compressive Hyperspectral Imaging with Plasmonic Filters and Subspace Approximate Message Passing**|Kausthubh Chandramouli et.al.|[2612.03072](https://arxiv.org/abs/2612.03072)|null|
+|**2026-12-01**|**Asymptotic Approximation of a Gaussian Integral**|Claude Petit et.al.|[2612.02553](https://arxiv.org/abs/2612.02553)|null|
+|**2026-11-30**|**Deep Image Prior for Ill-Posed CT Reconstruction With Case-Specific and Patch-Group Priors**|Ziyu Shu et.al.|[2611.40192](https://arxiv.org/abs/2611.40192)|null|
+|**2026-11-29**|**3D-DIP: Memory-Efficient Full-Volume Deep Image Prior for High-Resolution CT Reconstruction**|Ziyu Shu et.al.|[2611.39298](https://arxiv.org/abs/2611.39298)|null|
 |**2026-11-26**|**LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement**|Arjun Sharma et.al.|[2611.36508](https://arxiv.org/abs/2611.36508)|null|
 |**2026-11-26**|**FlowSlide-GS: Residual-Guided Periodic Gaussian Transport for 4D CT Reconstruction**|Kangneng Zhou et.al.|[2611.35384](https://arxiv.org/abs/2611.35384)|null|
 |**2026-11-25**|**Discretization-Invariant Unrolled Image Reconstruction with Nemytskii Neural Operators**|Guixian Xu et.al.|[2611.35259](https://arxiv.org/abs/2611.35259)|null|
@@ -1474,6 +1495,26 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Event reconstruction of low-energy neutrino interactions in DUNE's Far Detectors**| DUNE Collaboration et.al.|[2612.04133](https://arxiv.org/abs/2612.04133)|null|
+|**2026-12-02**|**Limits of Polynomial Converse Lyapunov Theory: Global Nonexistence and Exponential Degree Complexity**|Yuxiang Zhao et.al.|[2612.03890](https://arxiv.org/abs/2612.03890)|null|
+|**2026-12-02**|**Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point defects in sp-bonded semiconductors**|Thi Ngoc Huyen Vu et.al.|[2612.03865](https://arxiv.org/abs/2612.03865)|null|
+|**2026-12-02**|**G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity**|Thomas Gosney et.al.|[2612.03846](https://arxiv.org/abs/2612.03846)|null|
+|**2026-12-02**|**Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research**|Bohan Lyu et.al.|[2612.03329](https://arxiv.org/abs/2612.03329)|null|
+|**2026-12-01**|**Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization**|Tsung-Han Tsai et.al.|[2612.02384](https://arxiv.org/abs/2612.02384)|null|
+|**2026-12-01**|**Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water**|Yining Gan et.al.|[2612.02339](https://arxiv.org/abs/2612.02339)|null|
+|**2026-12-01**|**Noise Disentanglement via Cross-Reconstruction for Noise-Robust Speaker Verification**|Chong-Xin Gan et.al.|[2612.01910](https://arxiv.org/abs/2612.01910)|null|
+|**2026-12-01**|**HouseBench: Would You Live in a Generated Floor Plan?**|Yuxin Yang et.al.|[2612.01873](https://arxiv.org/abs/2612.01873)|null|
+|**2026-12-01**|**Beyond Point-wise Matching: Diversity-Aware Data Selection for Instruction Tuning via Gradient Subspace Optimization**|Jiyu Tian et.al.|[2612.01578](https://arxiv.org/abs/2612.01578)|null|
+|**2026-12-02**|**DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing**|Jinming Zhang et.al.|[2612.01480](https://arxiv.org/abs/2612.01480)|null|
+|**2026-12-01**|**WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image**|Lifu Wei et.al.|[2612.00969](https://arxiv.org/abs/2612.00969)|null|
+|**2026-12-01**|**Fairness Labels on Synthetic Tables: The Causal Graph Sets the Price of Parity**|Steven Golob et.al.|[2612.00911](https://arxiv.org/abs/2612.00911)|null|
+|**2026-11-30**|**A Miniature Hybrid-Actuated Soft Manipulator with FBG-Based Shape Sensing for Confined Medical Procedures**|Yumeng Cai et.al.|[2612.00278](https://arxiv.org/abs/2612.00278)|null|
+|**2026-11-30**|**Regulating Deep Fakes: Legal and Ethical Considerations**|Edvinas Meskys et.al.|[2612.00113](https://arxiv.org/abs/2612.00113)|null|
+|**2026-11-30**|**Visual Evidence Prototype-Guided Policy Optimization for Visual Reasoning**|Wenyi Xiao et.al.|[2611.40402](https://arxiv.org/abs/2611.40402)|null|
+|**2026-11-30**|**Synthetic-to-Real Imagery Substitution and Augmentation for Multispectral Landmine Detection**|Evan Li et.al.|[2611.40200](https://arxiv.org/abs/2611.40200)|null|
+|**2026-11-29**|**AI Climate Emulators Reproduce Their Parents' Temperature Extremes but Lose Land Memory**|Gan Zhang et.al.|[2611.40084](https://arxiv.org/abs/2611.40084)|null|
+|**2026-11-29**|**Decoupled Coarse-to-Fine Learning for Modulo Signal Recovery**|Yutao Jin et.al.|[2611.39909](https://arxiv.org/abs/2611.39909)|null|
+|**2026-11-29**|**Reconfigurable-Aperture Codebooks and Joint Beam Training for Pinching-Antenna Systems**|Cong Yu et.al.|[2611.39506](https://arxiv.org/abs/2611.39506)|null|
 |**2026-11-27**|**Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen**|Tao Yu et.al.|[2611.36988](https://arxiv.org/abs/2611.36988)|null|
 |**2026-11-27**|**GROW: Grounding with Long-Term Awareness for Skill-Incremental Robotic Manipulation**|Haozhi Cao et.al.|[2611.36825](https://arxiv.org/abs/2611.36825)|null|
 |**2026-11-27**|**LEvITAS: An Operator-Theoretic Variational model for Generative Modeling and Structured Synthesis**|Lokendra S. Thakur et.al.|[2611.36762](https://arxiv.org/abs/2611.36762)|null|
