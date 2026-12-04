@@ -1,4 +1,4 @@
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 <details>
@@ -15,6 +15,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation**|Sangwoo Youn et.al.|[2612.06248](https://arxiv.org/abs/2612.06248)|null|
+|**2026-12-03**|**ARUS: A Real-Time Ultrasound Simulator**|Cindy M. Solano-Cordero et.al.|[2612.05790](https://arxiv.org/abs/2612.05790)|null|
+|**2026-12-03**|**GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction**|Daniele Molino et.al.|[2612.05724](https://arxiv.org/abs/2612.05724)|null|
+|**2026-12-03**|**CFD-Derived versus Uniform Static Pressure Loading in Biomechanical Modelling of Abdominal Aortic Aneurysms**|Mohammad Najafidoust et.al.|[2612.05498](https://arxiv.org/abs/2612.05498)|null|
+|**2026-12-03**|**Privacy-Preserving Classification of German Thoracic CT Reports Under Resource Constraints Using Large Language Models and Fine-Tuned Encoders**|Franziska Weber et.al.|[2612.05382](https://arxiv.org/abs/2612.05382)|null|
 |**2026-12-02**|**A proof-of-concept simulation study of detector-scattered coincidences for attenuation map estimation in plastic scintillator PET**|Satyam Tiwari et.al.|[2612.04326](https://arxiv.org/abs/2612.04326)|null|
 |**2026-12-02**|**A microstructure-informed continuum model for nonlinear resonant dynamics and slow recovery in granular rock**|Ryley G. Hill et.al.|[2612.04299](https://arxiv.org/abs/2612.04299)|null|
 |**2026-12-02**|**SliceHeads: A Python Package for Benchmarking Classification Heads on Frozen 2D Vision Foundation Model Embeddings for Volumetric Medical Imaging**|Moshe Amitay et.al.|[2612.03422](https://arxiv.org/abs/2612.03422)|null|
@@ -991,12 +996,13 @@
 |**2017-02-23**|**Characterization of the previous normal-dose CT scan induced nonlocal means regularization method for low-dose CT image reconstruction**|Hao Zhang et.al.|[1702.06668](https://arxiv.org/abs/1702.06668)|null|
 |**2018-02-07**|**A deep convolutional neural network using directional wavelets for low-dose X-ray CT reconstruction**|Eunhee Kang et.al.|[1610.09736](https://arxiv.org/abs/1610.09736)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## SVCT
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction**|Daniele Molino et.al.|[2612.05724](https://arxiv.org/abs/2612.05724)|null|
 |**2026-12-02**|**High-Resolution and High-Precision CT Reconstruction Using Quantum Annealing under a Limited Qubit Budget**|Ao Wang et.al.|[2612.03117](https://arxiv.org/abs/2612.03117)|null|
 |**2026-12-02**|**Compressive Hyperspectral Imaging with Plasmonic Filters and Subspace Approximate Message Passing**|Kausthubh Chandramouli et.al.|[2612.03072](https://arxiv.org/abs/2612.03072)|null|
 |**2026-12-01**|**Asymptotic Approximation of a Gaussian Integral**|Claude Petit et.al.|[2612.02553](https://arxiv.org/abs/2612.02553)|null|
@@ -1499,12 +1505,17 @@
 |**2019-09-17**|**Sparse-View X-Ray CT Reconstruction Using  $\ell_1$  Prior with Learned Transform**|Xuehang Zheng et.al.|[1711.00905](https://arxiv.org/abs/1711.00905)|null|
 |**2018-03-29**|**Framing U-Net via Deep Convolutional Framelets: Application to Sparse-view CT**|Yoseob Han et.al.|[1708.08333](https://arxiv.org/abs/1708.08333)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## GAN in CT
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids**|Shanshan Wang et.al.|[2612.06242](https://arxiv.org/abs/2612.06242)|null|
+|**2026-12-03**|**Instance-Annotated Pseudo-Neuron Image Synthesis via GAN-Diffusion model for Superior Instance Segmentation**|Zhenzhen You et.al.|[2612.05552](https://arxiv.org/abs/2612.05552)|null|
+|**2026-12-03**|**Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks**|Jingcheng Liang et.al.|[2612.05418](https://arxiv.org/abs/2612.05418)|null|
+|**2026-12-03**|**Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix**|Ruozhuo Gan et.al.|[2612.05370](https://arxiv.org/abs/2612.05370)|null|
+|**2026-12-03**|**Redefining Emergency Spinal Imaging Pathways: A Feasibility Study using Synthetic MRI from CT in the Diagnosis of Cauda Equina Syndrome**|Paul Banahan et.al.|[2612.05332](https://arxiv.org/abs/2612.05332)|null|
 |**2026-12-02**|**Event reconstruction of low-energy neutrino interactions in DUNE's Far Detectors**| DUNE Collaboration et.al.|[2612.04133](https://arxiv.org/abs/2612.04133)|null|
 |**2026-12-02**|**Limits of Polynomial Converse Lyapunov Theory: Global Nonexistence and Exponential Degree Complexity**|Yuxiang Zhao et.al.|[2612.03890](https://arxiv.org/abs/2612.03890)|null|
 |**2026-12-02**|**Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point defects in sp-bonded semiconductors**|Thi Ngoc Huyen Vu et.al.|[2612.03865](https://arxiv.org/abs/2612.03865)|null|
@@ -1516,7 +1527,7 @@
 |**2026-12-01**|**HouseBench: Would You Live in a Generated Floor Plan?**|Yuxin Yang et.al.|[2612.01873](https://arxiv.org/abs/2612.01873)|null|
 |**2026-12-01**|**Beyond Point-wise Matching: Diversity-Aware Data Selection for Instruction Tuning via Gradient Subspace Optimization**|Jiyu Tian et.al.|[2612.01578](https://arxiv.org/abs/2612.01578)|null|
 |**2026-12-02**|**DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing**|Jinming Zhang et.al.|[2612.01480](https://arxiv.org/abs/2612.01480)|null|
-|**2026-12-01**|**WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image**|Lifu Wei et.al.|[2612.00969](https://arxiv.org/abs/2612.00969)|null|
+|**2026-12-03**|**WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image**|Lifu Wei et.al.|[2612.00969](https://arxiv.org/abs/2612.00969)|null|
 |**2026-12-01**|**Fairness Labels on Synthetic Tables: The Causal Graph Sets the Price of Parity**|Steven Golob et.al.|[2612.00911](https://arxiv.org/abs/2612.00911)|null|
 |**2026-11-30**|**A Miniature Hybrid-Actuated Soft Manipulator with FBG-Based Shape Sensing for Confined Medical Procedures**|Yumeng Cai et.al.|[2612.00278](https://arxiv.org/abs/2612.00278)|null|
 |**2026-11-30**|**Regulating Deep Fakes: Legal and Ethical Considerations**|Edvinas Meskys et.al.|[2612.00113](https://arxiv.org/abs/2612.00113)|null|
@@ -3749,7 +3760,7 @@
 |**2017-03-27**|**Recurrent Topic-Transition GAN for Visual Paragraph Generation**|Xiaodan Liang et.al.|[1703.07022](https://arxiv.org/abs/1703.07022)|null|
 |**2017-05-09**|**Style Transfer Generative Adversarial Networks: Learning to Play Chess Differently**|Muthuraman Chidambaram et.al.|[1702.06762](https://arxiv.org/abs/1702.06762)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## Diffusion in CT
 
@@ -3797,5 +3808,5 @@
 |**2024-01-30**|**Parallel Diffusion Model-based Sparse-view Cone-beam Breast CT**|Wenjun Xia et.al.|[2303.12861](https://arxiv.org/abs/2303.12861)|null|
 |**2022-11-21**|**Patch-Based Denoising Diffusion Probabilistic Model for Sparse-View CT Reconstruction**|Wenjun Xia et.al.|[2211.10388](https://arxiv.org/abs/2211.10388)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
