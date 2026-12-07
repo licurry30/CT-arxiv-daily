@@ -15,6 +15,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data**|Daniel Khaykelson et.al.|[2612.07499](https://arxiv.org/abs/2612.07499)|null|
+|**2026-12-04**|**FlowSeed: Continuous-Time Contrast-Enhanced CT Synthesis via Organ-Aware Gaussian-Weighted Residual Splatting**|Zishuo Wan et.al.|[2612.07130](https://arxiv.org/abs/2612.07130)|null|
+|**2026-12-04**|**Thermal-fluid modeling and defect criteria for porosity prediction in laser powder bed fusion**|Mehrdad Zomorodiyan et.al.|[2612.06987](https://arxiv.org/abs/2612.06987)|null|
+|**2026-12-04**|**DUAL-Med: Dynamic Unified Aggregation of Layerwise Representations for Global-Local Medical Vision-Language Pre-training**|Siyi Du et.al.|[2612.06730](https://arxiv.org/abs/2612.06730)|null|
+|**2026-12-04**|**CT Reasoning with Fewer Visual Tokens through Adaptive 3D Inspection**|Zhipeng Tang et.al.|[2612.06672](https://arxiv.org/abs/2612.06672)|null|
 |**2026-12-03**|**Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation**|Sangwoo Youn et.al.|[2612.06248](https://arxiv.org/abs/2612.06248)|null|
 |**2026-12-03**|**ARUS: A Real-Time Ultrasound Simulator**|Cindy M. Solano-Cordero et.al.|[2612.05790](https://arxiv.org/abs/2612.05790)|null|
 |**2026-12-03**|**GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction**|Daniele Molino et.al.|[2612.05724](https://arxiv.org/abs/2612.05724)|null|
@@ -1511,6 +1516,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding**|Qiushi Lyu et.al.|[2612.07981](https://arxiv.org/abs/2612.07981)|null|
+|**2026-12-04**|**The Magpie project II: evolution of the plane of faintest satellite galaxies around Milky Way alike haloes**|Xu Zhao et.al.|[2612.07677](https://arxiv.org/abs/2612.07677)|null|
+|**2026-12-04**|**Periods of diagonal Green currents and derivatives of Jacquet--Rallis orbital integrals**|Congling Qiu et.al.|[2612.07621](https://arxiv.org/abs/2612.07621)|null|
+|**2026-12-04**|**Sharp Degree Bound of Polynomial Barrier Certificates under Additive Disturbances**|Yuxiang Zhao et.al.|[2612.07542](https://arxiv.org/abs/2612.07542)|null|
+|**2026-12-04**|**Thermal-fluid modeling and defect criteria for porosity prediction in laser powder bed fusion**|Mehrdad Zomorodiyan et.al.|[2612.06987](https://arxiv.org/abs/2612.06987)|null|
+|**2026-12-04**|**Modeling Macrosegregation in Dissimilar-Metal Welding and Additive Manufacturing with CALPHAD Thermodynamics**|Rakibul Islam Kanak et.al.|[2612.06976](https://arxiv.org/abs/2612.06976)|null|
+|**2026-12-03**|**Spin-Driven Polarization Encoding for Quantum Communication by Four-Wave Mixing in CdSe Quantum Dots**|Shuyue Feng et.al.|[2612.06604](https://arxiv.org/abs/2612.06604)|null|
+|**2026-12-03**|**Phonon Monte Carlo Study of Thermal Transport between a Nanoscale Tip and a Substrate**|Masoud Aghaamini et.al.|[2612.06524](https://arxiv.org/abs/2612.06524)|null|
 |**2026-12-03**|**Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids**|Shanshan Wang et.al.|[2612.06242](https://arxiv.org/abs/2612.06242)|null|
 |**2026-12-03**|**Instance-Annotated Pseudo-Neuron Image Synthesis via GAN-Diffusion model for Superior Instance Segmentation**|Zhenzhen You et.al.|[2612.05552](https://arxiv.org/abs/2612.05552)|null|
 |**2026-12-03**|**Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks**|Jingcheng Liang et.al.|[2612.05418](https://arxiv.org/abs/2612.05418)|null|
