@@ -2,13 +2,19 @@
 layout: default
 ---
 
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**HOST-CT: lesion-aware holistic organ-structured tokens for compact CT representations**|Sebastian Ziegelmayer et.al.|[2612.10519](https://arxiv.org/abs/2612.10519)|null|
+|**2026-12-07**|**Agreement of chest CT report metrics with radiologist-adjudicated errors**|Hanbin Ko et.al.|[2612.10377](https://arxiv.org/abs/2612.10377)|null|
+|**2026-12-05**|**Single-Shot Iterative Recovery of Attenuation and Dark-field using Modulated Phase Grating: a stepping-free approach**|Murtuza S. Taqi et.al.|[2612.09206](https://arxiv.org/abs/2612.09206)|null|
+|**2026-12-05**|**ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration**|Jaehyun Cho et.al.|[2612.08723](https://arxiv.org/abs/2612.08723)|null|
+|**2026-12-04**|**RAGOR-CT: Learning Where and How to Retrieve Organ-Specific Evidence via Reinforcement Learning for 3D CT Radiology Report Generation**|Ling Chen et.al.|[2612.08414](https://arxiv.org/abs/2612.08414)|null|
+|**2026-12-04**|**Separate supervision of semantic features in vision-language learning for lung nodules on computed tomography**|Kento Sugimoto et.al.|[2612.08171](https://arxiv.org/abs/2612.08171)|null|
 |**2026-12-04**|**Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data**|Daniel Khaykelson et.al.|[2612.07499](https://arxiv.org/abs/2612.07499)|null|
 |**2026-12-04**|**FlowSeed: Continuous-Time Contrast-Enhanced CT Synthesis via Organ-Aware Gaussian-Weighted Residual Splatting**|Zishuo Wan et.al.|[2612.07130](https://arxiv.org/abs/2612.07130)|null|
 |**2026-12-04**|**Thermal-fluid modeling and defect criteria for porosity prediction in laser powder bed fusion**|Mehrdad Zomorodiyan et.al.|[2612.06987](https://arxiv.org/abs/2612.06987)|null|
@@ -999,6 +1005,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-05**|**Microwave Bone Imaging: Reconstruction of Anthropomorphic Numerical Calcaneus Phantoms for Bone Diseases Diagnosis**|Alessia Cannatà et.al.|[2612.09030](https://arxiv.org/abs/2612.09030)|null|
+|**2026-12-05**|**Advancements in Microwave Bone Imaging: Tomographic Reconstruction of an Anthropomorphic Calcaneus Phantom Using a Specialized Imaging Prototype for Bone Health Applications**|Alessia Cannatà et.al.|[2612.09025](https://arxiv.org/abs/2612.09025)|null|
+|**2026-12-04**|**Anatomical Support in Sparse-View X-ray-to-CT Reconstruction: A Controlled Gaussian Splatting Study**|Dohyun Kweon et.al.|[2612.08175](https://arxiv.org/abs/2612.08175)|null|
 |**2026-12-03**|**GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction**|Daniele Molino et.al.|[2612.05724](https://arxiv.org/abs/2612.05724)|null|
 |**2026-12-02**|**High-Resolution and High-Precision CT Reconstruction Using Quantum Annealing under a Limited Qubit Budget**|Ao Wang et.al.|[2612.03117](https://arxiv.org/abs/2612.03117)|null|
 |**2026-12-02**|**Compressive Hyperspectral Imaging with Plasmonic Filters and Subspace Approximate Message Passing**|Kausthubh Chandramouli et.al.|[2612.03072](https://arxiv.org/abs/2612.03072)|null|
@@ -1506,6 +1515,18 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**Bessel periods and theta correspondence for orthogonal groups**|Jaeho Haan et.al.|[2612.11392](https://arxiv.org/abs/2612.11392)|null|
+|**2026-12-07**|**Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers**|Aryan Das et.al.|[2612.11251](https://arxiv.org/abs/2612.11251)|null|
+|**2026-12-07**|**RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play**|Haowen Gong et.al.|[2612.11069](https://arxiv.org/abs/2612.11069)|null|
+|**2026-12-07**|**Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction**|Cheng Wan et.al.|[2612.10899](https://arxiv.org/abs/2612.10899)|null|
+|**2026-12-07**|**HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning**|Changya Li et.al.|[2612.10249](https://arxiv.org/abs/2612.10249)|null|
+|**2026-12-07**|**Quasi-Static Approach to Solid-Solid Nucleation**|Weijian Jiang et.al.|[2612.10209](https://arxiv.org/abs/2612.10209)|null|
+|**2026-12-06**|**Non-Equilibrium phonon transport across diamond heterostructure interfaces**|Jinchen Han et.al.|[2612.09927](https://arxiv.org/abs/2612.09927)|null|
+|**2026-12-06**|**TabJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification**|Zhi Tu et.al.|[2612.09765](https://arxiv.org/abs/2612.09765)|null|
+|**2026-12-06**|**Scalable Decomposition-based Quantum Optimization for Wireless Communications: Algorithm and Evaluation**|Gan Zheng et.al.|[2612.09623](https://arxiv.org/abs/2612.09623)|null|
+|**2026-12-06**|**AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery**|Gan Zhang et.al.|[2612.09490](https://arxiv.org/abs/2612.09490)|null|
+|**2026-12-05**|**Foundation Model Challenge for Ultrasound Image Analysis**|Jieyun Bai et.al.|[2612.08724](https://arxiv.org/abs/2612.08724)|null|
+|**2026-12-04**|**A Single Stage Current-Fed Dual-Active-Bridge Microinverter with Intrinsic Active Power Decoupling**|Xipei Yu et.al.|[2612.08224](https://arxiv.org/abs/2612.08224)|null|
 |**2026-12-04**|**PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding**|Qiushi Lyu et.al.|[2612.07981](https://arxiv.org/abs/2612.07981)|null|
 |**2026-12-04**|**The Magpie project II: evolution of the plane of faintest satellite galaxies around Milky Way alike haloes**|Xu Zhao et.al.|[2612.07677](https://arxiv.org/abs/2612.07677)|null|
 |**2026-12-04**|**Periods of diagonal Green currents and derivatives of Jacquet--Rallis orbital integrals**|Congling Qiu et.al.|[2612.07621](https://arxiv.org/abs/2612.07621)|null|
