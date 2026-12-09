@@ -2,13 +2,21 @@
 layout: default
 ---
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**LeaRes: Agentic Airway Flow Simulation at Population Scale**|Thomas Sharp et.al.|[2612.13594](https://arxiv.org/abs/2612.13594)|null|
+|**2026-12-08**|**Object-Adaptive Scan Design for Sparse View CT Imaging**|Jingsong Lin et.al.|[2612.13566](https://arxiv.org/abs/2612.13566)|null|
+|**2026-12-08**|**Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation**|Praveenbalaji Rajendran et.al.|[2612.13337](https://arxiv.org/abs/2612.13337)|null|
+|**2026-12-08**|**Projection-Domain Gradient Consistency for Phantom-Free CBCT Self-Calibration**|Zhisheng Wang et.al.|[2612.13093](https://arxiv.org/abs/2612.13093)|null|
+|**2026-12-08**|**Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?**|Lukáš Jochymek et.al.|[2612.13061](https://arxiv.org/abs/2612.13061)|null|
+|**2026-12-08**|**Unified Continuous Filtered Backprojection by 2D Learnable Interpolation Network**|Hui Lin et.al.|[2612.12914](https://arxiv.org/abs/2612.12914)|null|
+|**2026-12-08**|**Generalized Radon Space: Unified Projection Representation Across CT Geometries**|Hui Lin et.al.|[2612.12735](https://arxiv.org/abs/2612.12735)|null|
+|**2026-12-08**|**Cross-Geometry Supervised Projection Learning for CT in Generalized Radon Space**|Hanze Liu et.al.|[2612.12525](https://arxiv.org/abs/2612.12525)|null|
 |**2026-12-07**|**HOST-CT: lesion-aware holistic organ-structured tokens for compact CT representations**|Sebastian Ziegelmayer et.al.|[2612.10519](https://arxiv.org/abs/2612.10519)|null|
 |**2026-12-07**|**Agreement of chest CT report metrics with radiologist-adjudicated errors**|Hanbin Ko et.al.|[2612.10377](https://arxiv.org/abs/2612.10377)|null|
 |**2026-12-05**|**Single-Shot Iterative Recovery of Attenuation and Dark-field using Modulated Phase Grating: a stepping-free approach**|Murtuza S. Taqi et.al.|[2612.09206](https://arxiv.org/abs/2612.09206)|null|
@@ -1005,6 +1013,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Object-Adaptive Scan Design for Sparse View CT Imaging**|Jingsong Lin et.al.|[2612.13566](https://arxiv.org/abs/2612.13566)|null|
+|**2026-12-08**|**TomosipoDynamic: A native and unifying algorithm development framework for realistic dynamic CT reconstruction**|Ezgi Demircan-Tureyen et.al.|[2612.13229](https://arxiv.org/abs/2612.13229)|null|
+|**2026-12-08**|**Unified Continuous Filtered Backprojection by 2D Learnable Interpolation Network**|Hui Lin et.al.|[2612.12914](https://arxiv.org/abs/2612.12914)|null|
 |**2026-12-05**|**Microwave Bone Imaging: Reconstruction of Anthropomorphic Numerical Calcaneus Phantoms for Bone Diseases Diagnosis**|Alessia Cannatà et.al.|[2612.09030](https://arxiv.org/abs/2612.09030)|null|
 |**2026-12-05**|**Advancements in Microwave Bone Imaging: Tomographic Reconstruction of an Anthropomorphic Calcaneus Phantom Using a Specialized Imaging Prototype for Bone Health Applications**|Alessia Cannatà et.al.|[2612.09025](https://arxiv.org/abs/2612.09025)|null|
 |**2026-12-04**|**Anatomical Support in Sparse-View X-ray-to-CT Reconstruction: A Controlled Gaussian Splatting Study**|Dohyun Kweon et.al.|[2612.08175](https://arxiv.org/abs/2612.08175)|null|
@@ -1515,6 +1526,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?**|Lukáš Jochymek et.al.|[2612.13061](https://arxiv.org/abs/2612.13061)|null|
+|**2026-12-08**|**Do Empathy Rewards Reflect Real Users?**|Xinche Zhang et.al.|[2612.12758](https://arxiv.org/abs/2612.12758)|null|
+|**2026-12-08**|**Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction**|Masih Bagheri et.al.|[2612.12548](https://arxiv.org/abs/2612.12548)|null|
+|**2026-12-08**|**Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing**|He Gao et.al.|[2612.12350](https://arxiv.org/abs/2612.12350)|null|
 |**2026-12-07**|**Bessel periods and theta correspondence for orthogonal groups**|Jaeho Haan et.al.|[2612.11392](https://arxiv.org/abs/2612.11392)|null|
 |**2026-12-07**|**Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers**|Aryan Das et.al.|[2612.11251](https://arxiv.org/abs/2612.11251)|null|
 |**2026-12-07**|**RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play**|Haowen Gong et.al.|[2612.11069](https://arxiv.org/abs/2612.11069)|null|
@@ -1522,7 +1537,7 @@ layout: default
 |**2026-12-07**|**HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning**|Changya Li et.al.|[2612.10249](https://arxiv.org/abs/2612.10249)|null|
 |**2026-12-07**|**Quasi-Static Approach to Solid-Solid Nucleation**|Weijian Jiang et.al.|[2612.10209](https://arxiv.org/abs/2612.10209)|null|
 |**2026-12-06**|**Non-Equilibrium phonon transport across diamond heterostructure interfaces**|Jinchen Han et.al.|[2612.09927](https://arxiv.org/abs/2612.09927)|null|
-|**2026-12-06**|**TabJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification**|Zhi Tu et.al.|[2612.09765](https://arxiv.org/abs/2612.09765)|null|
+|**2026-12-08**|**TableJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification**|Zhi Tu et.al.|[2612.09765](https://arxiv.org/abs/2612.09765)|null|
 |**2026-12-06**|**Scalable Decomposition-based Quantum Optimization for Wireless Communications: Algorithm and Evaluation**|Gan Zheng et.al.|[2612.09623](https://arxiv.org/abs/2612.09623)|null|
 |**2026-12-06**|**AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery**|Gan Zhang et.al.|[2612.09490](https://arxiv.org/abs/2612.09490)|null|
 |**2026-12-05**|**Foundation Model Challenge for Ultrasound Image Analysis**|Jieyun Bai et.al.|[2612.08724](https://arxiv.org/abs/2612.08724)|null|
