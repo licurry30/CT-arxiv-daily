@@ -2,13 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.09
+## Updated on 2026.12.11
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**Bias-aware Bayesian Optimization for Bilevel Learning in Inverse Problems**|Mike Baumann et.al.|[2612.15004](https://arxiv.org/abs/2612.15004)|null|
+|**2026-12-09**|**Platform-Independent Virtual Monoenergetic Imaging for Spectral CT and Virtual Imaging Trials**|Dale Black et.al.|[2612.14353](https://arxiv.org/abs/2612.14353)|null|
+|**2026-12-09**|**3D Convolutional Neural Network Fusion Model for Lung Nodule Detection**|Yejin Chen et.al.|[2612.14216](https://arxiv.org/abs/2612.14216)|null|
 |**2026-12-08**|**LeaRes: Agentic Airway Flow Simulation at Population Scale**|Thomas Sharp et.al.|[2612.13594](https://arxiv.org/abs/2612.13594)|null|
 |**2026-12-08**|**Object-Adaptive Scan Design for Sparse View CT Imaging**|Jingsong Lin et.al.|[2612.13566](https://arxiv.org/abs/2612.13566)|null|
 |**2026-12-08**|**Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation**|Praveenbalaji Rajendran et.al.|[2612.13337](https://arxiv.org/abs/2612.13337)|null|
@@ -1526,8 +1529,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding**|Zheng Cao et.al.|[2612.15199](https://arxiv.org/abs/2612.15199)|null|
+|**2026-12-09**|**Kerr-enhanced spin-magnon coupling for protected NV-center quantum batteries**|Cheng-Tai Wu et.al.|[2612.14613](https://arxiv.org/abs/2612.14613)|null|
+|**2026-12-09**|**Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration**|Chenxuan Yao et.al.|[2612.14422](https://arxiv.org/abs/2612.14422)|null|
+|**2026-12-09**|**Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope**|Minghao Gan et.al.|[2612.14202](https://arxiv.org/abs/2612.14202)|null|
+|**2026-12-08**|**Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A Multiscale Phonon Transport Framework**|Amir Abdolhosseinzadeh et.al.|[2612.13954](https://arxiv.org/abs/2612.13954)|null|
+|**2026-12-08**|**Eighty years of computing and billions of years of evolution: time is information**|Li Gan et.al.|[2612.13830](https://arxiv.org/abs/2612.13830)|null|
 |**2026-12-08**|**Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?**|Lukáš Jochymek et.al.|[2612.13061](https://arxiv.org/abs/2612.13061)|null|
-|**2026-12-08**|**Do Empathy Rewards Reflect Real Users?**|Xinche Zhang et.al.|[2612.12758](https://arxiv.org/abs/2612.12758)|null|
+|**2026-12-09**|**Do Empathy Rewards Reflect Real Users?**|Xinche Zhang et.al.|[2612.12758](https://arxiv.org/abs/2612.12758)|null|
 |**2026-12-08**|**Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction**|Masih Bagheri et.al.|[2612.12548](https://arxiv.org/abs/2612.12548)|null|
 |**2026-12-08**|**Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing**|He Gao et.al.|[2612.12350](https://arxiv.org/abs/2612.12350)|null|
 |**2026-12-07**|**Bessel periods and theta correspondence for orthogonal groups**|Jaeho Haan et.al.|[2612.11392](https://arxiv.org/abs/2612.11392)|null|
@@ -1539,7 +1548,7 @@ layout: default
 |**2026-12-06**|**Non-Equilibrium phonon transport across diamond heterostructure interfaces**|Jinchen Han et.al.|[2612.09927](https://arxiv.org/abs/2612.09927)|null|
 |**2026-12-08**|**TableJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification**|Zhi Tu et.al.|[2612.09765](https://arxiv.org/abs/2612.09765)|null|
 |**2026-12-06**|**Scalable Decomposition-based Quantum Optimization for Wireless Communications: Algorithm and Evaluation**|Gan Zheng et.al.|[2612.09623](https://arxiv.org/abs/2612.09623)|null|
-|**2026-12-06**|**AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery**|Gan Zhang et.al.|[2612.09490](https://arxiv.org/abs/2612.09490)|null|
+|**2026-12-09**|**AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery**|Gan Zhang et.al.|[2612.09490](https://arxiv.org/abs/2612.09490)|null|
 |**2026-12-05**|**Foundation Model Challenge for Ultrasound Image Analysis**|Jieyun Bai et.al.|[2612.08724](https://arxiv.org/abs/2612.08724)|null|
 |**2026-12-04**|**A Single Stage Current-Fed Dual-Active-Bridge Microinverter with Intrinsic Active Power Decoupling**|Xipei Yu et.al.|[2612.08224](https://arxiv.org/abs/2612.08224)|null|
 |**2026-12-04**|**PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding**|Qiushi Lyu et.al.|[2612.07981](https://arxiv.org/abs/2612.07981)|null|
