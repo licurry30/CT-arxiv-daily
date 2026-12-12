@@ -2,13 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.11
+## Updated on 2026.12.12
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling**|Geng Niu et.al.|[2612.17130](https://arxiv.org/abs/2612.17130)|null|
 |**2026-12-09**|**Bias-aware Bayesian Optimization for Bilevel Learning in Inverse Problems**|Mike Baumann et.al.|[2612.15004](https://arxiv.org/abs/2612.15004)|null|
 |**2026-12-09**|**Platform-Independent Virtual Monoenergetic Imaging for Spectral CT and Virtual Imaging Trials**|Dale Black et.al.|[2612.14353](https://arxiv.org/abs/2612.14353)|null|
 |**2026-12-09**|**3D Convolutional Neural Network Fusion Model for Lung Nodule Detection**|Yejin Chen et.al.|[2612.14216](https://arxiv.org/abs/2612.14216)|null|
@@ -1016,6 +1017,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Fast and Memory-Efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction with Voxel-Based Projectors**|Mahrokh Najaf et.al.|[2612.17075](https://arxiv.org/abs/2612.17075)|null|
+|**2026-12-10**|**Mobile channel sensing: Holography-enabled channel prediction for efficient 6G communications**|Jindiao Huang et.al.|[2612.16157](https://arxiv.org/abs/2612.16157)|null|
 |**2026-12-08**|**Object-Adaptive Scan Design for Sparse View CT Imaging**|Jingsong Lin et.al.|[2612.13566](https://arxiv.org/abs/2612.13566)|null|
 |**2026-12-08**|**TomosipoDynamic: A native and unifying algorithm development framework for realistic dynamic CT reconstruction**|Ezgi Demircan-Tureyen et.al.|[2612.13229](https://arxiv.org/abs/2612.13229)|null|
 |**2026-12-08**|**Unified Continuous Filtered Backprojection by 2D Learnable Interpolation Network**|Hui Lin et.al.|[2612.12914](https://arxiv.org/abs/2612.12914)|null|
@@ -1529,6 +1532,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**|Kartik Narayan et.al.|[2612.17347](https://arxiv.org/abs/2612.17347)|null|
+|**2026-12-10**|**Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators**|Qianqi Yan et.al.|[2612.17285](https://arxiv.org/abs/2612.17285)|null|
+|**2026-12-10**|**TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events**|Zijian Wu et.al.|[2612.17163](https://arxiv.org/abs/2612.17163)|null|
 |**2026-12-09**|**DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding**|Zheng Cao et.al.|[2612.15199](https://arxiv.org/abs/2612.15199)|null|
 |**2026-12-09**|**Kerr-enhanced spin-magnon coupling for protected NV-center quantum batteries**|Cheng-Tai Wu et.al.|[2612.14613](https://arxiv.org/abs/2612.14613)|null|
 |**2026-12-09**|**Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration**|Chenxuan Yao et.al.|[2612.14422](https://arxiv.org/abs/2612.14422)|null|
