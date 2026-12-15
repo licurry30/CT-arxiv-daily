@@ -15,9 +15,17 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-13**|**LLM Agents for Clinical Communication Training: Voice-Based Patient Simulation and OSCE-Style Assessment**|Jiawei Xu et.al.|[2612.20856](https://arxiv.org/abs/2612.20856)|null|
+|**2026-12-12**|**Understanding Cross-Modal Interaction in Multimodal Deep Learning: A Study in PET/CT Segmentation**|Mohamed Mahmoud et.al.|[2612.19794](https://arxiv.org/abs/2612.19794)|null|
+|**2026-12-11**|**PurCA: a physics-based generative model for cardiac digital twins**|Francisco Sahli Costabal et.al.|[2612.19380](https://arxiv.org/abs/2612.19380)|null|
+|**2026-12-11**|**Haemorrhagic Transformation Segmentation Under Multicentre Heterogeneity in the ESCAPE-NA1 Trial**|Yassien Tawfik et.al.|[2612.19203](https://arxiv.org/abs/2612.19203)|null|
+|**2026-12-11**|**Registration-in-the-Loop Cross-Modal Similarity Learning from Foundation-Model Features**|Onur Ali Zeybekoglu et.al.|[2612.18860](https://arxiv.org/abs/2612.18860)|null|
+|**2026-12-11**|**Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation**|Anqi Zou et.al.|[2612.17965](https://arxiv.org/abs/2612.17965)|null|
+|**2026-12-10**|**Detecting Lymph Node Metastasis in Micro-CT: Radiomic vs. Foundation-model Representations**|Garance Haefliger et.al.|[2612.17503](https://arxiv.org/abs/2612.17503)|null|
+|**2026-12-10**|**From Image Entropy Minimization to Projection Fidelity: Coarse-to-Fine Geometric Self-Calibration for CBCT**|Tong Lin et.al.|[2612.17502](https://arxiv.org/abs/2612.17502)|null|
 |**2026-12-10**|**Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling**|Geng Niu et.al.|[2612.17130](https://arxiv.org/abs/2612.17130)|null|
 |**2026-12-09**|**Bias-aware Bayesian Optimization for Bilevel Learning in Inverse Problems**|Mike Baumann et.al.|[2612.15004](https://arxiv.org/abs/2612.15004)|null|
-|**2026-12-09**|**Platform-Independent Virtual Monoenergetic Imaging for Spectral CT and Virtual Imaging Trials**|Dale Black et.al.|[2612.14353](https://arxiv.org/abs/2612.14353)|null|
+|**2026-12-11**|**Platform-Independent Virtual Monoenergetic Imaging for Spectral CT and Virtual Imaging Trials**|Dale Black et.al.|[2612.14353](https://arxiv.org/abs/2612.14353)|null|
 |**2026-12-09**|**3D Convolutional Neural Network Fusion Model for Lung Nodule Detection**|Yejin Chen et.al.|[2612.14216](https://arxiv.org/abs/2612.14216)|null|
 |**2026-12-08**|**LeaRes: Agentic Airway Flow Simulation at Population Scale**|Thomas Sharp et.al.|[2612.13594](https://arxiv.org/abs/2612.13594)|null|
 |**2026-12-08**|**Object-Adaptive Scan Design for Sparse View CT Imaging**|Jingsong Lin et.al.|[2612.13566](https://arxiv.org/abs/2612.13566)|null|
@@ -1025,6 +1033,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-12**|**Joint Sparsity-Order and Variance Estimation from Sparse Binary Compressive Measurements via Profile Occupancy Energy Mixture (POEM)**|Sahil Chauhan et.al.|[2612.20104](https://arxiv.org/abs/2612.20104)|null|
+|**2026-12-11**|**Training-Free Exact-Budget Haar-Guided Allocation with Graph Conditioning for Two-Stage Image Compressive Sensing**|Jin Zhang et.al.|[2612.17928](https://arxiv.org/abs/2612.17928)|null|
 |**2026-12-10**|**Fast and Memory-Efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction with Voxel-Based Projectors**|Mahrokh Najaf et.al.|[2612.17075](https://arxiv.org/abs/2612.17075)|null|
 |**2026-12-10**|**Mobile channel sensing: Holography-enabled channel prediction for efficient 6G communications**|Jindiao Huang et.al.|[2612.16157](https://arxiv.org/abs/2612.16157)|null|
 |**2026-12-08**|**Object-Adaptive Scan Design for Sparse View CT Imaging**|Jingsong Lin et.al.|[2612.13566](https://arxiv.org/abs/2612.13566)|null|
@@ -1542,6 +1552,25 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Automorphic Green Currents**|Li Cai et.al.|[2612.21512](https://arxiv.org/abs/2612.21512)|null|
+|**2026-12-14**|**Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model**|Kangzhi Zhang et.al.|[2612.21442](https://arxiv.org/abs/2612.21442)|null|
+|**2026-12-14**|**EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders**|Jihao Hou et.al.|[2612.21367](https://arxiv.org/abs/2612.21367)|null|
+|**2026-12-13**|**A BiGaN CSI Drive with Modular Construction for a High-speed Motor**|Devinda Molligoda et.al.|[2612.20595](https://arxiv.org/abs/2612.20595)|null|
+|**2026-12-13**|**Generalized Graph Structure Learning**|Jiayang Su et.al.|[2612.20523](https://arxiv.org/abs/2612.20523)|null|
+|**2026-12-13**|**Multiphase Ranking and Constant Runtime of Linear Constraint Loops**|Yuxiang Zhao et.al.|[2612.20477](https://arxiv.org/abs/2612.20477)|null|
+|**2026-12-13**|**MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting**|Jiayang Wu et.al.|[2612.20403](https://arxiv.org/abs/2612.20403)|null|
+|**2026-12-12**|**Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation**|Han Yang et.al.|[2612.20185](https://arxiv.org/abs/2612.20185)|null|
+|**2026-12-12**|**Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces**|Yuwen Zhang et.al.|[2612.19957](https://arxiv.org/abs/2612.19957)|null|
+|**2026-12-12**|**Robust Delegation**|Ricardo Alonso et.al.|[2612.19784](https://arxiv.org/abs/2612.19784)|null|
+|**2026-12-12**|**Robust Advice from Artificial Intelligence**|Ricardo Alonso et.al.|[2612.19770](https://arxiv.org/abs/2612.19770)|null|
+|**2026-12-12**|**MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move**|Zhengding Luo et.al.|[2612.19604](https://arxiv.org/abs/2612.19604)|null|
+|**2026-12-11**|**A Diffusion Method for Nonmonotone General-Sum Games with Population Convergence Analysis**|Seth Golembeski et.al.|[2612.19386](https://arxiv.org/abs/2612.19386)|null|
+|**2026-12-11**|**A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis**|Wenjie Liao et.al.|[2612.18241](https://arxiv.org/abs/2612.18241)|null|
+|**2026-12-11**|**Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind**|Keyao Shen et.al.|[2612.18066](https://arxiv.org/abs/2612.18066)|null|
+|**2026-12-11**|**Ultracompact Bends for Dense Visible Photonics on a Deuterated Silicon Nitride and Oxide (SiNx:D-SiOy:D) Platform**|Eunso Shin et.al.|[2612.17919](https://arxiv.org/abs/2612.17919)|null|
+|**2026-12-11**|**Region-constrained augmentation for MEGA-PRESS Quantifier-Aware Evaluation of Region-Constrained Sim-to-Real Augmentation for MEGA-PRESS GABA**|Jiayu Xu et.al.|[2612.17875](https://arxiv.org/abs/2612.17875)|null|
+|**2026-12-11**|**Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H $_2$  Case Study of the NISQ-to-Early-Fault-Tolerant Transition**|Yu Gan et.al.|[2612.17841](https://arxiv.org/abs/2612.17841)|null|
+|**2026-12-10**|**Background-Induced Forces Are Non-Reciprocal**|Xucheng Gan et.al.|[2612.17532](https://arxiv.org/abs/2612.17532)|null|
 |**2026-12-10**|**MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**|Kartik Narayan et.al.|[2612.17347](https://arxiv.org/abs/2612.17347)|null|
 |**2026-12-10**|**Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators**|Qianqi Yan et.al.|[2612.17285](https://arxiv.org/abs/2612.17285)|null|
 |**2026-12-10**|**TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events**|Zijian Wu et.al.|[2612.17163](https://arxiv.org/abs/2612.17163)|null|
