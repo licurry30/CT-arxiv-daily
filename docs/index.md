@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.15
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
