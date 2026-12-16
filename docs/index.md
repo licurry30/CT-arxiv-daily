@@ -1032,6 +1032,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**RAPHA - RAndom PHased Arrays for data dimensionality reduction in radio astronomy: from compressed acquisition to image formation**|Chung San Chu et.al.|[2612.24758](https://arxiv.org/abs/2612.24758)|null|
 |**2026-12-15**|**Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement**|Linrui Dai et.al.|[2612.23843](https://arxiv.org/abs/2612.23843)|null|
 |**2026-12-15**|**Edge-enhancing template-based CT reconstruction with  $L^1$ -Wasserstein distance and weighted anisotropic total variation**|Yiming Gao et.al.|[2612.23641](https://arxiv.org/abs/2612.23641)|null|
 |**2026-12-14**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](https://arxiv.org/abs/2612.22915)|null|
@@ -1552,6 +1553,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**The Power of PPT in Quantum de Finetti Theorems**|Julius A. Zeiss et.al.|[2612.25029](https://arxiv.org/abs/2612.25029)|null|
+|**2026-12-15**|**The codegree Turán density of the  $3$ -uniform tight cycles  $C_5$  and  $C_7$ **|Hanle Dai et.al.|[2612.24708](https://arxiv.org/abs/2612.24708)|null|
 |**2026-12-15**|**Parity-Time Symmetric Brewster Metasurfaces**|Baiyu Gan et.al.|[2612.24150](https://arxiv.org/abs/2612.24150)|null|
 |**2026-12-15**|**Uncertainty-Aware Reward Modeling for Partial Label Disambiguation**|Jinfu Fan et.al.|[2612.23790](https://arxiv.org/abs/2612.23790)|null|
 |**2026-12-14**|**Synthetic quantitative MRI using a generative adversarial network with multi-contrast fusion**|Adam M. Saunders et.al.|[2612.23186](https://arxiv.org/abs/2612.23186)|null|
