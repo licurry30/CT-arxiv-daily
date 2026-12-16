@@ -2,16 +2,23 @@
 layout: default
 ---
 
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement**|Linrui Dai et.al.|[2612.23843](https://arxiv.org/abs/2612.23843)|null|
+|**2026-12-14**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](https://arxiv.org/abs/2612.22915)|null|
+|**2026-12-14**|**Text-Bridged Contrastive Pretraining with Privileged CT Information for Chest Radiographs**|João Renato Ribeiro Manesco et.al.|[2612.22637](https://arxiv.org/abs/2612.22637)|null|
+|**2026-12-14**|**Fast, CPU-based Electron Event Clustering of TPX3 Files for Electron Microscopy**|Lucas J Martin et.al.|[2612.22442](https://arxiv.org/abs/2612.22442)|null|
+|**2026-12-14**|**Bayesian Variational Deep Learning with Stochastic Perturbations and Langevin Expectation Maximization for Unsupervised Image-Quality Enhancement**|Vatsala Sharma et.al.|[2612.22266](https://arxiv.org/abs/2612.22266)|null|
+|**2026-12-14**|**Exploring 3D Cardiac Anatomy Reconstruction from Smartphone Inertial Sensing**|Lei Wang et.al.|[2612.21996](https://arxiv.org/abs/2612.21996)|null|
+|**2026-12-14**|**Swin-TransKalman: a Kalman-filter decoder for abdominal multi-organ segmentation in CT**|Sheng-Wei Chan et.al.|[2612.21940](https://arxiv.org/abs/2612.21940)|null|
 |**2026-12-13**|**LLM Agents for Clinical Communication Training: Voice-Based Patient Simulation and OSCE-Style Assessment**|Jiawei Xu et.al.|[2612.20856](https://arxiv.org/abs/2612.20856)|null|
 |**2026-12-12**|**Understanding Cross-Modal Interaction in Multimodal Deep Learning: A Study in PET/CT Segmentation**|Mohamed Mahmoud et.al.|[2612.19794](https://arxiv.org/abs/2612.19794)|null|
-|**2026-12-11**|**PurCA: a physics-based generative model for cardiac digital twins**|Francisco Sahli Costabal et.al.|[2612.19380](https://arxiv.org/abs/2612.19380)|null|
+|**2026-12-15**|**PurCA: a physics-based generative model for cardiac digital twins**|Francisco Sahli Costabal et.al.|[2612.19380](https://arxiv.org/abs/2612.19380)|null|
 |**2026-12-11**|**Haemorrhagic Transformation Segmentation Under Multicentre Heterogeneity in the ESCAPE-NA1 Trial**|Yassien Tawfik et.al.|[2612.19203](https://arxiv.org/abs/2612.19203)|null|
 |**2026-12-11**|**Registration-in-the-Loop Cross-Modal Similarity Learning from Foundation-Model Features**|Onur Ali Zeybekoglu et.al.|[2612.18860](https://arxiv.org/abs/2612.18860)|null|
 |**2026-12-11**|**Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation**|Anqi Zou et.al.|[2612.17965](https://arxiv.org/abs/2612.17965)|null|
@@ -1025,6 +1032,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement**|Linrui Dai et.al.|[2612.23843](https://arxiv.org/abs/2612.23843)|null|
+|**2026-12-15**|**Edge-enhancing template-based CT reconstruction with  $L^1$ -Wasserstein distance and weighted anisotropic total variation**|Yiming Gao et.al.|[2612.23641](https://arxiv.org/abs/2612.23641)|null|
+|**2026-12-14**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](https://arxiv.org/abs/2612.22915)|null|
 |**2026-12-12**|**Joint Sparsity-Order and Variance Estimation from Sparse Binary Compressive Measurements via Profile Occupancy Energy Mixture (POEM)**|Sahil Chauhan et.al.|[2612.20104](https://arxiv.org/abs/2612.20104)|null|
 |**2026-12-11**|**Training-Free Exact-Budget Haar-Guided Allocation with Graph Conditioning for Two-Stage Image Compressive Sensing**|Jin Zhang et.al.|[2612.17928](https://arxiv.org/abs/2612.17928)|null|
 |**2026-12-10**|**Fast and Memory-Efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction with Voxel-Based Projectors**|Mahrokh Najaf et.al.|[2612.17075](https://arxiv.org/abs/2612.17075)|null|
@@ -1542,11 +1552,21 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Parity-Time Symmetric Brewster Metasurfaces**|Baiyu Gan et.al.|[2612.24150](https://arxiv.org/abs/2612.24150)|null|
+|**2026-12-15**|**Uncertainty-Aware Reward Modeling for Partial Label Disambiguation**|Jinfu Fan et.al.|[2612.23790](https://arxiv.org/abs/2612.23790)|null|
+|**2026-12-14**|**Synthetic quantitative MRI using a generative adversarial network with multi-contrast fusion**|Adam M. Saunders et.al.|[2612.23186](https://arxiv.org/abs/2612.23186)|null|
+|**2026-12-13**|**H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction**|Jiayang Wu et.al.|[2612.23073](https://arxiv.org/abs/2612.23073)|null|
+|**2026-12-14**|**NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing**|Yanan Wang et.al.|[2612.22751](https://arxiv.org/abs/2612.22751)|null|
+|**2026-12-14**|**PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing**|Tianchen Ma et.al.|[2612.22668](https://arxiv.org/abs/2612.22668)|null|
+|**2026-12-14**|**Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs**|Daosheng Tang et.al.|[2612.22539](https://arxiv.org/abs/2612.22539)|null|
+|**2026-12-14**|**GAN-Based Eddy-Viscosity Wall Model for Large Eddy Simulation of Periodic Hill Flow**|Takumi Endo et.al.|[2612.21796](https://arxiv.org/abs/2612.21796)|null|
+|**2026-12-14**|**CelVec: Generating Vector Illustrations with Coupled Strokes and Regions**|Xingyue Lin et.al.|[2612.21794](https://arxiv.org/abs/2612.21794)|null|
+|**2026-12-14**|**ID-Tucker-FFT Accelerated Volume Integral Equation Solver for 2D  $\mathrm{TM}_z$  Scattering**|Arda Yalcinkaya et.al.|[2612.21685](https://arxiv.org/abs/2612.21685)|null|
 |**2026-12-14**|**Automorphic Green Currents**|Li Cai et.al.|[2612.21512](https://arxiv.org/abs/2612.21512)|null|
 |**2026-12-14**|**Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model**|Kangzhi Zhang et.al.|[2612.21442](https://arxiv.org/abs/2612.21442)|null|
 |**2026-12-14**|**EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders**|Jihao Hou et.al.|[2612.21367](https://arxiv.org/abs/2612.21367)|null|
 |**2026-12-13**|**A BiGaN CSI Drive with Modular Construction for a High-speed Motor**|Devinda Molligoda et.al.|[2612.20595](https://arxiv.org/abs/2612.20595)|null|
-|**2026-12-13**|**Generalized Graph Structure Learning**|Jiayang Su et.al.|[2612.20523](https://arxiv.org/abs/2612.20523)|null|
+|**2026-12-15**|**Generalized Graph Structure Learning**|Jiayang Su et.al.|[2612.20523](https://arxiv.org/abs/2612.20523)|null|
 |**2026-12-13**|**Multiphase Ranking and Constant Runtime of Linear Constraint Loops**|Yuxiang Zhao et.al.|[2612.20477](https://arxiv.org/abs/2612.20477)|null|
 |**2026-12-13**|**MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting**|Jiayang Wu et.al.|[2612.20403](https://arxiv.org/abs/2612.20403)|null|
 |**2026-12-12**|**Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation**|Han Yang et.al.|[2612.20185](https://arxiv.org/abs/2612.20185)|null|
