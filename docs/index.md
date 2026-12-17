@@ -2,13 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging**|Utkarsh Verma et.al.|[2612.27041](https://arxiv.org/abs/2612.27041)|null|
+|**2026-12-16**|**Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery**|Tim Redick et.al.|[2612.26813](https://arxiv.org/abs/2612.26813)|null|
+|**2026-12-15**|**Realigning Generative Priors for Mismatched Inverse Problems**|Timofey Efimov et.al.|[2612.25626](https://arxiv.org/abs/2612.25626)|null|
 |**2026-12-15**|**Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement**|Linrui Dai et.al.|[2612.23843](https://arxiv.org/abs/2612.23843)|null|
 |**2026-12-14**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](https://arxiv.org/abs/2612.22915)|null|
 |**2026-12-14**|**Text-Bridged Contrastive Pretraining with Privileged CT Information for Chest Radiographs**|João Renato Ribeiro Manesco et.al.|[2612.22637](https://arxiv.org/abs/2612.22637)|null|
@@ -1032,11 +1035,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Projection-domain splatting for accelerating few-spoke radial MRI reconstruction**|Michael Ferraro et.al.|[2612.26326](https://arxiv.org/abs/2612.26326)|null|
+|**2026-12-16**|**Fourier-Dual Gaussian Representations for 3D Non-Cartesian Parallel MRI Reconstruction**|Qiaoxin Li et.al.|[2612.26308](https://arxiv.org/abs/2612.26308)|null|
+|**2026-12-15**|**Realigning Generative Priors for Mismatched Inverse Problems**|Timofey Efimov et.al.|[2612.25626](https://arxiv.org/abs/2612.25626)|null|
 |**2026-12-15**|**RAPHA - RAndom PHased Arrays for data dimensionality reduction in radio astronomy: from compressed acquisition to image formation**|Chung San Chu et.al.|[2612.24758](https://arxiv.org/abs/2612.24758)|null|
 |**2026-12-15**|**Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement**|Linrui Dai et.al.|[2612.23843](https://arxiv.org/abs/2612.23843)|null|
 |**2026-12-15**|**Edge-enhancing template-based CT reconstruction with  $L^1$ -Wasserstein distance and weighted anisotropic total variation**|Yiming Gao et.al.|[2612.23641](https://arxiv.org/abs/2612.23641)|null|
 |**2026-12-14**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](https://arxiv.org/abs/2612.22915)|null|
-|**2026-12-12**|**Joint Sparsity-Order and Variance Estimation from Sparse Binary Compressive Measurements via Profile Occupancy Energy Mixture (POEM)**|Sahil Chauhan et.al.|[2612.20104](https://arxiv.org/abs/2612.20104)|null|
+|**2026-12-16**|**Joint Sparsity-Order and Variance Estimation from Sparse Binary Compressive Measurements via Profile Occupancy Energy Mixture (POEM)**|Sahil Chauhan et.al.|[2612.20104](https://arxiv.org/abs/2612.20104)|null|
 |**2026-12-11**|**Training-Free Exact-Budget Haar-Guided Allocation with Graph Conditioning for Two-Stage Image Compressive Sensing**|Jin Zhang et.al.|[2612.17928](https://arxiv.org/abs/2612.17928)|null|
 |**2026-12-10**|**Fast and Memory-Efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction with Voxel-Based Projectors**|Mahrokh Najaf et.al.|[2612.17075](https://arxiv.org/abs/2612.17075)|null|
 |**2026-12-10**|**Mobile channel sensing: Holography-enabled channel prediction for efficient 6G communications**|Jindiao Huang et.al.|[2612.16157](https://arxiv.org/abs/2612.16157)|null|
@@ -1553,6 +1559,15 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Cardea: Learning How Much Robot Policies Should Rely on Imagination**|Xiuyu Yang et.al.|[2612.27229](https://arxiv.org/abs/2612.27229)|null|
+|**2026-12-16**|**Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness**|Jiacheng Cui et.al.|[2612.27210](https://arxiv.org/abs/2612.27210)|null|
+|**2026-12-16**|**Approximate slice rank at finite and infinite places**|Ruiqing Yan et.al.|[2612.27001](https://arxiv.org/abs/2612.27001)|null|
+|**2026-12-16**|**Conditional ACGAN for Physical Layer Authentication Against Malicious RIS Spoofing**|Amira Bendaimi et.al.|[2612.26495](https://arxiv.org/abs/2612.26495)|null|
+|**2026-12-16**|**A remark on the explicit local theta correspondence**|Thomas Lanard et.al.|[2612.26421](https://arxiv.org/abs/2612.26421)|null|
+|**2026-12-16**|**XR-Harness: Unified Embodiment Primitives for Physical Foundation Models**|Heiro Lin et.al.|[2612.26417](https://arxiv.org/abs/2612.26417)|null|
+|**2026-12-16**|**Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples**|Pawel Pukowski et.al.|[2612.26309](https://arxiv.org/abs/2612.26309)|null|
+|**2026-12-15**|**The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol**|Xuechun Luo et.al.|[2612.25397](https://arxiv.org/abs/2612.25397)|null|
+|**2026-12-15**|**Magnitude-preserving Discriminators Enable Efficient GANs**|Nick Yiwen Huang et.al.|[2612.25388](https://arxiv.org/abs/2612.25388)|null|
 |**2026-12-15**|**The Power of PPT in Quantum de Finetti Theorems**|Julius A. Zeiss et.al.|[2612.25029](https://arxiv.org/abs/2612.25029)|null|
 |**2026-12-15**|**The codegree Turán density of the  $3$ -uniform tight cycles  $C_5$  and  $C_7$ **|Hanle Dai et.al.|[2612.24708](https://arxiv.org/abs/2612.24708)|null|
 |**2026-12-15**|**Parity-Time Symmetric Brewster Metasurfaces**|Baiyu Gan et.al.|[2612.24150](https://arxiv.org/abs/2612.24150)|null|
@@ -1561,7 +1576,7 @@ layout: default
 |**2026-12-13**|**H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction**|Jiayang Wu et.al.|[2612.23073](https://arxiv.org/abs/2612.23073)|null|
 |**2026-12-14**|**NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing**|Yanan Wang et.al.|[2612.22751](https://arxiv.org/abs/2612.22751)|null|
 |**2026-12-14**|**PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing**|Tianchen Ma et.al.|[2612.22668](https://arxiv.org/abs/2612.22668)|null|
-|**2026-12-14**|**Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs**|Daosheng Tang et.al.|[2612.22539](https://arxiv.org/abs/2612.22539)|null|
+|**2026-12-16**|**Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field but Weak in the Net Spreading Resistance**|Daosheng Tang et.al.|[2612.22539](https://arxiv.org/abs/2612.22539)|null|
 |**2026-12-14**|**GAN-Based Eddy-Viscosity Wall Model for Large Eddy Simulation of Periodic Hill Flow**|Takumi Endo et.al.|[2612.21796](https://arxiv.org/abs/2612.21796)|null|
 |**2026-12-14**|**CelVec: Generating Vector Illustrations with Coupled Strokes and Regions**|Xingyue Lin et.al.|[2612.21794](https://arxiv.org/abs/2612.21794)|null|
 |**2026-12-14**|**ID-Tucker-FFT Accelerated Volume Integral Equation Solver for 2D  $\mathrm{TM}_z$  Scattering**|Arda Yalcinkaya et.al.|[2612.21685](https://arxiv.org/abs/2612.21685)|null|
