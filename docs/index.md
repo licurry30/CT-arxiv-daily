@@ -2,18 +2,21 @@
 layout: default
 ---
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**SynerFuseCT: Synergistic Fusion of Vision Foundation Model and CNN for Osteoporosis Classification in HR-pQCT**|Mohseu Rashid Subah et.al.|[2612.27853](https://arxiv.org/abs/2612.27853)|null|
+|**2026-12-17**|**Beyond Visual Denoising:A Physiology-Grounded Benchmark for Low-Count Dynamic SPECT**|Yifei Zhang et.al.|[2612.27796](https://arxiv.org/abs/2612.27796)|null|
+|**2026-12-17**|**AbdoNet: Integrating 3D Organ Segmentation and 2.5D CNN-RNN Modeling for CT-Based Abdominal Trauma Detection**|Minghao Dai et.al.|[2612.27672](https://arxiv.org/abs/2612.27672)|null|
 |**2026-12-16**|**GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging**|Utkarsh Verma et.al.|[2612.27041](https://arxiv.org/abs/2612.27041)|null|
 |**2026-12-16**|**Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery**|Tim Redick et.al.|[2612.26813](https://arxiv.org/abs/2612.26813)|null|
 |**2026-12-15**|**Realigning Generative Priors for Mismatched Inverse Problems**|Timofey Efimov et.al.|[2612.25626](https://arxiv.org/abs/2612.25626)|null|
 |**2026-12-15**|**Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement**|Linrui Dai et.al.|[2612.23843](https://arxiv.org/abs/2612.23843)|null|
-|**2026-12-14**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](https://arxiv.org/abs/2612.22915)|null|
+|**2026-12-17**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](https://arxiv.org/abs/2612.22915)|null|
 |**2026-12-14**|**Text-Bridged Contrastive Pretraining with Privileged CT Information for Chest Radiographs**|João Renato Ribeiro Manesco et.al.|[2612.22637](https://arxiv.org/abs/2612.22637)|null|
 |**2026-12-14**|**Fast, CPU-based Electron Event Clustering of TPX3 Files for Electron Microscopy**|Lucas J Martin et.al.|[2612.22442](https://arxiv.org/abs/2612.22442)|null|
 |**2026-12-14**|**Bayesian Variational Deep Learning with Stochastic Perturbations and Langevin Expectation Maximization for Unsupervised Image-Quality Enhancement**|Vatsala Sharma et.al.|[2612.22266](https://arxiv.org/abs/2612.22266)|null|
@@ -1041,7 +1044,7 @@ layout: default
 |**2026-12-15**|**RAPHA - RAndom PHased Arrays for data dimensionality reduction in radio astronomy: from compressed acquisition to image formation**|Chung San Chu et.al.|[2612.24758](https://arxiv.org/abs/2612.24758)|null|
 |**2026-12-15**|**Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement**|Linrui Dai et.al.|[2612.23843](https://arxiv.org/abs/2612.23843)|null|
 |**2026-12-15**|**Edge-enhancing template-based CT reconstruction with  $L^1$ -Wasserstein distance and weighted anisotropic total variation**|Yiming Gao et.al.|[2612.23641](https://arxiv.org/abs/2612.23641)|null|
-|**2026-12-14**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](https://arxiv.org/abs/2612.22915)|null|
+|**2026-12-17**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](https://arxiv.org/abs/2612.22915)|null|
 |**2026-12-16**|**Joint Sparsity-Order and Variance Estimation from Sparse Binary Compressive Measurements via Profile Occupancy Energy Mixture (POEM)**|Sahil Chauhan et.al.|[2612.20104](https://arxiv.org/abs/2612.20104)|null|
 |**2026-12-11**|**Training-Free Exact-Budget Haar-Guided Allocation with Graph Conditioning for Two-Stage Image Compressive Sensing**|Jin Zhang et.al.|[2612.17928](https://arxiv.org/abs/2612.17928)|null|
 |**2026-12-10**|**Fast and Memory-Efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction with Voxel-Based Projectors**|Mahrokh Najaf et.al.|[2612.17075](https://arxiv.org/abs/2612.17075)|null|
@@ -1559,6 +1562,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**N-Polar AlGaN/GaN HBT with High Current Gain ~ 285**|Md Saklain Morshed et.al.|[2612.28544](https://arxiv.org/abs/2612.28544)|null|
+|**2026-12-17**|**ATHENA: A Task-agnostic Harness for Embodied Navigation Agents**|Zeyuan Yang et.al.|[2612.27944](https://arxiv.org/abs/2612.27944)|null|
+|**2026-12-17**|**The Jacobian Energy Deficit in Generative Modeling**|Konpat Preechakul et.al.|[2612.27729](https://arxiv.org/abs/2612.27729)|null|
 |**2026-12-16**|**Cardea: Learning How Much Robot Policies Should Rely on Imagination**|Xiuyu Yang et.al.|[2612.27229](https://arxiv.org/abs/2612.27229)|null|
 |**2026-12-16**|**Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness**|Jiacheng Cui et.al.|[2612.27210](https://arxiv.org/abs/2612.27210)|null|
 |**2026-12-16**|**Approximate slice rank at finite and infinite places**|Ruiqing Yan et.al.|[2612.27001](https://arxiv.org/abs/2612.27001)|null|
