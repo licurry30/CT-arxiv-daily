@@ -9,6 +9,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography**|Ahmed Kallala et.al.|[2612.31054](https://arxiv.org/abs/2612.31054)|null|
+|**2026-12-18**|**Likelihood Learning via Measurement Plug-and-Play for Inverse Problems**|Thai Duong Nguyen et.al.|[2612.30943](https://arxiv.org/abs/2612.30943)|null|
+|**2026-12-18**|**Covariance of photon-counting CT under paralyzable pulse pileup: Count-count and count-integral correlations and their implications for spectral imaging**|Yukang Song et.al.|[2612.30908](https://arxiv.org/abs/2612.30908)|null|
+|**2026-12-18**|**When Medical Attributes Disagree: Testing Query-Specific Visual Judgment in Vision-Language Models**|Ruibo Hou et.al.|[2612.30638](https://arxiv.org/abs/2612.30638)|null|
+|**2026-12-18**|**Physics-Based Multimodal Cardiac Image Synthesis**|Elias Stenhede et.al.|[2612.30545](https://arxiv.org/abs/2612.30545)|null|
 |**2026-12-17**|**SynerFuseCT: Synergistic Fusion of Vision Foundation Model and CNN for Osteoporosis Classification in HR-pQCT**|Mohseu Rashid Subah et.al.|[2612.27853](https://arxiv.org/abs/2612.27853)|null|
 |**2026-12-17**|**Beyond Visual Denoising:A Physiology-Grounded Benchmark for Low-Count Dynamic SPECT**|Yifei Zhang et.al.|[2612.27796](https://arxiv.org/abs/2612.27796)|null|
 |**2026-12-17**|**AbdoNet: Integrating 3D Organ Segmentation and 2.5D CNN-RNN Modeling for CT-Based Abdominal Trauma Detection**|Minghao Dai et.al.|[2612.27672](https://arxiv.org/abs/2612.27672)|null|
@@ -1562,8 +1567,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**PSWS: Learning Predictive Semantic World State for Multimodal Understanding**|Chunlei Meng et.al.|[2612.30646](https://arxiv.org/abs/2612.30646)|null|
+|**2026-12-18**|**CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training**|Shengzhe Gan et.al.|[2612.30624](https://arxiv.org/abs/2612.30624)|null|
+|**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](https://arxiv.org/abs/2612.29812)|null|
+|**2026-12-16**|**Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning**|Mingyu Jin et.al.|[2612.29452](https://arxiv.org/abs/2612.29452)|null|
 |**2026-12-17**|**N-Polar AlGaN/GaN HBT with High Current Gain ~ 285**|Md Saklain Morshed et.al.|[2612.28544](https://arxiv.org/abs/2612.28544)|null|
-|**2026-12-17**|**ATHENA: A Task-agnostic Harness for Embodied Navigation Agents**|Zeyuan Yang et.al.|[2612.27944](https://arxiv.org/abs/2612.27944)|null|
+|**2026-12-18**|**ATHENA: A Task-agnostic Harness for Embodied Navigation Agents**|Zeyuan Yang et.al.|[2612.27944](https://arxiv.org/abs/2612.27944)|null|
 |**2026-12-17**|**The Jacobian Energy Deficit in Generative Modeling**|Konpat Preechakul et.al.|[2612.27729](https://arxiv.org/abs/2612.27729)|null|
 |**2026-12-16**|**Cardea: Learning How Much Robot Policies Should Rely on Imagination**|Xiuyu Yang et.al.|[2612.27229](https://arxiv.org/abs/2612.27229)|null|
 |**2026-12-16**|**Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness**|Jiacheng Cui et.al.|[2612.27210](https://arxiv.org/abs/2612.27210)|null|
