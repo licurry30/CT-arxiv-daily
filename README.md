@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 <details>
@@ -15,6 +15,12 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**AI readers of medical images share more misses with each other than with human readers**|Soroosh Tayebi Arasteh et.al.|[2612.35396](https://arxiv.org/abs/2612.35396)|null|
+|**2026-12-21**|**Mapping Nanodomains with Weak Reflections in Low-Dose 4D-SCED of Organic Solar-Cell Blends by Energy Filtering and Noise-Normalized Methods**|Mingjian Wu et.al.|[2612.34810](https://arxiv.org/abs/2612.34810)|null|
+|**2026-12-21**|**HiLo-CBCT-LTR Dataset: A Comprehensive High- and Low Dose Cone Beam CT Phantom Dataset for Learned Tomographic Reconstruction**|Sepideh Hatamikia et.al.|[2612.34808](https://arxiv.org/abs/2612.34808)|null|
+|**2026-12-20**|**Three-Dimensional Joint Estimation of Initial Pressure and Sound Speed Distributions Using Canonical Object Constraints in Photoacoustic Computed Tomography**|Gangwon Jeong et.al.|[2612.32997](https://arxiv.org/abs/2612.32997)|null|
+|**2026-12-19**|**Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark**|Ngoc Trinh Pham et.al.|[2612.32104](https://arxiv.org/abs/2612.32104)|null|
+|**2026-12-18**|**A fast multicriteria model for 3D crack image generation**|Martin Alexander Memmesheimer et.al.|[2612.31393](https://arxiv.org/abs/2612.31393)|null|
 |**2026-12-18**|**Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography**|Ahmed Kallala et.al.|[2612.31054](https://arxiv.org/abs/2612.31054)|null|
 |**2026-12-18**|**Likelihood Learning via Measurement Plug-and-Play for Inverse Problems**|Thai Duong Nguyen et.al.|[2612.30943](https://arxiv.org/abs/2612.30943)|null|
 |**2026-12-18**|**Covariance of photon-counting CT under paralyzable pulse pileup: Count-count and count-integral correlations and their implications for spectral imaging**|Yukang Song et.al.|[2612.30908](https://arxiv.org/abs/2612.30908)|null|
@@ -1045,12 +1051,14 @@
 |**2017-02-23**|**Characterization of the previous normal-dose CT scan induced nonlocal means regularization method for low-dose CT image reconstruction**|Hao Zhang et.al.|[1702.06668](https://arxiv.org/abs/1702.06668)|null|
 |**2018-02-07**|**A deep convolutional neural network using directional wavelets for low-dose X-ray CT reconstruction**|Eunhee Kang et.al.|[1610.09736](https://arxiv.org/abs/1610.09736)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## SVCT
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-20**|**Continuous Syndrome Forensics for Proactive Image Manipulation Localization and Reconstruction**|Haonan An et.al.|[2612.33163](https://arxiv.org/abs/2612.33163)|null|
+|**2026-12-18**|**Tensor-Based Parametric Channel Estimation for FIM-Aided Doubly-Dispersive MIMO Systems**|André L. F. de Almeida et.al.|[2612.31637](https://arxiv.org/abs/2612.31637)|null|
 |**2026-12-16**|**Projection-domain splatting for accelerating few-spoke radial MRI reconstruction**|Michael Ferraro et.al.|[2612.26326](https://arxiv.org/abs/2612.26326)|null|
 |**2026-12-16**|**Fourier-Dual Gaussian Representations for 3D Non-Cartesian Parallel MRI Reconstruction**|Qiaoxin Li et.al.|[2612.26308](https://arxiv.org/abs/2612.26308)|null|
 |**2026-12-15**|**Realigning Generative Priors for Mismatched Inverse Problems**|Timofey Efimov et.al.|[2612.25626](https://arxiv.org/abs/2612.25626)|null|
@@ -1571,12 +1579,29 @@
 |**2019-09-17**|**Sparse-View X-Ray CT Reconstruction Using  $\ell_1$  Prior with Learned Transform**|Xuehang Zheng et.al.|[1711.00905](https://arxiv.org/abs/1711.00905)|null|
 |**2018-03-29**|**Framing U-Net via Deep Convolutional Framelets: Application to Sparse-view CT**|Yoseob Han et.al.|[1708.08333](https://arxiv.org/abs/1708.08333)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## GAN in CT
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**Accelerating Phase Equilibrium Calculations for Multi-Component Polymer Systems with Gradient-Enhanced Active Learning**|Jun-Yang Liu et.al.|[2612.34966](https://arxiv.org/abs/2612.34966)|null|
+|**2026-12-21**|**TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms**|Zhenfeng Gan et.al.|[2612.34900](https://arxiv.org/abs/2612.34900)|null|
+|**2026-12-21**|**PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots**|Yuchen Wang et.al.|[2612.34892](https://arxiv.org/abs/2612.34892)|null|
+|**2026-12-21**|**High-quality deep learning-based image synthesis for bronchoscopy**|Haowei Huang et.al.|[2612.34625](https://arxiv.org/abs/2612.34625)|null|
+|**2026-12-21**|**PLATO: A Unified World-State Representation for VLA Perception and Prediction**|Yuyin Yang et.al.|[2612.34276](https://arxiv.org/abs/2612.34276)|null|
+|**2026-12-21**|**Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds**|Xiaowen Qiu et.al.|[2612.33800](https://arxiv.org/abs/2612.33800)|null|
+|**2026-12-20**|**Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs**|Erfan Shabani et.al.|[2612.33536](https://arxiv.org/abs/2612.33536)|null|
+|**2026-12-20**|**Hearing the Crowd Before It Speaks: Open-Ended Social Response Generation from Videos**|Ruiqi Yang et.al.|[2612.33521](https://arxiv.org/abs/2612.33521)|null|
+|**2026-12-20**|**Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs**|HuangSheng Gan et.al.|[2612.33143](https://arxiv.org/abs/2612.33143)|null|
+|**2026-12-20**|**Tensor-Train Rank Bounds for Densities in the Yau--Yau Filter**|Weiye Gan et.al.|[2612.32976](https://arxiv.org/abs/2612.32976)|null|
+|**2026-12-20**|**TVTS: Learning Time-Varying Dynamics and Directed Cross-Variable Dependencies for Multivariate Time Series Forecasting**|Peng He et.al.|[2612.32872](https://arxiv.org/abs/2612.32872)|null|
+|**2026-12-20**|**The integral filling radius of complex projective space**|Ruiqi Zhao et.al.|[2612.32786](https://arxiv.org/abs/2612.32786)|null|
+|**2026-12-20**|**Blinking can mimic light-induced slowing of carbon nanotubes in water**|Qi Pan et.al.|[2612.32692](https://arxiv.org/abs/2612.32692)|null|
+|**2026-12-19**|**Seasonal-to-Multiyear Wind Forecast Skill Across the Global Wind Fleet**|Gan Zhang et.al.|[2612.32621](https://arxiv.org/abs/2612.32621)|null|
+|**2026-12-19**|**AI Alignment: Incomplete Communication and Guardrail Design**|Tan Gan et.al.|[2612.31995](https://arxiv.org/abs/2612.31995)|null|
+|**2026-12-18**|**Oxygen Penetration and Transport Kinetics in Al1-xScxN Thin Films**|Yinuo Zhang et.al.|[2612.31682](https://arxiv.org/abs/2612.31682)|null|
+|**2026-12-18**|**Reconstruction of scattering amplitudes with generative models**|Glòria Montaña et.al.|[2612.31471](https://arxiv.org/abs/2612.31471)|null|
 |**2026-12-18**|**PSWS: Learning Predictive Semantic World State for Multimodal Understanding**|Chunlei Meng et.al.|[2612.30646](https://arxiv.org/abs/2612.30646)|null|
 |**2026-12-18**|**CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training**|Shengzhe Gan et.al.|[2612.30624](https://arxiv.org/abs/2612.30624)|null|
 |**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](https://arxiv.org/abs/2612.29812)|null|
@@ -3906,7 +3931,7 @@
 |**2017-03-27**|**Recurrent Topic-Transition GAN for Visual Paragraph Generation**|Xiaodan Liang et.al.|[1703.07022](https://arxiv.org/abs/1703.07022)|null|
 |**2017-05-09**|**Style Transfer Generative Adversarial Networks: Learning to Play Chess Differently**|Muthuraman Chidambaram et.al.|[1702.06762](https://arxiv.org/abs/1702.06762)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## Diffusion in CT
 
@@ -3954,5 +3979,5 @@
 |**2024-01-30**|**Parallel Diffusion Model-based Sparse-view Cone-beam Breast CT**|Wenjun Xia et.al.|[2303.12861](https://arxiv.org/abs/2303.12861)|null|
 |**2022-11-21**|**Patch-Based Denoising Diffusion Probabilistic Model for Sparse-View CT Reconstruction**|Wenjun Xia et.al.|[2211.10388](https://arxiv.org/abs/2211.10388)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
