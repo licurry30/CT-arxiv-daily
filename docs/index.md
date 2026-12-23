@@ -2,13 +2,15 @@
 layout: default
 ---
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Anatomical--Functional Perforator Correspondence Measurement by Multimodal DIRT--CTA Fusion in DIEP Flap Planning**|Warre Clarys et.al.|[2612.36212](https://arxiv.org/abs/2612.36212)|null|
+|**2026-12-19**|**A Survey of 3D CT Report Generation: From Volume to Text**|Renjie Liang et.al.|[2612.35529](https://arxiv.org/abs/2612.35529)|null|
 |**2026-12-21**|**AI readers of medical images share more misses with each other than with human readers**|Soroosh Tayebi Arasteh et.al.|[2612.35396](https://arxiv.org/abs/2612.35396)|null|
 |**2026-12-21**|**Mapping Nanodomains with Weak Reflections in Low-Dose 4D-SCED of Organic Solar-Cell Blends by Energy Filtering and Noise-Normalized Methods**|Mingjian Wu et.al.|[2612.34810](https://arxiv.org/abs/2612.34810)|null|
 |**2026-12-21**|**HiLo-CBCT-LTR Dataset: A Comprehensive High- and Low Dose Cone Beam CT Phantom Dataset for Learned Tomographic Reconstruction**|Sepideh Hatamikia et.al.|[2612.34808](https://arxiv.org/abs/2612.34808)|null|
@@ -20,6 +22,7 @@ layout: default
 |**2026-12-18**|**Covariance of photon-counting CT under paralyzable pulse pileup: Count-count and count-integral correlations and their implications for spectral imaging**|Yukang Song et.al.|[2612.30908](https://arxiv.org/abs/2612.30908)|null|
 |**2026-12-18**|**When Medical Attributes Disagree: Testing Query-Specific Visual Judgment in Vision-Language Models**|Ruibo Hou et.al.|[2612.30638](https://arxiv.org/abs/2612.30638)|null|
 |**2026-12-18**|**Physics-Based Multimodal Cardiac Image Synthesis**|Elias Stenhede et.al.|[2612.30545](https://arxiv.org/abs/2612.30545)|null|
+|**2026-12-22**|**MoDeFold: Modal-Degradation Joint Unfolding for All-in-One Medical Image Restoration**|Ping Chen et.al.|[2612.30009](https://arxiv.org/abs/2612.30009)|null|
 |**2026-12-17**|**SynerFuseCT: Synergistic Fusion of Vision Foundation Model and CNN for Osteoporosis Classification in HR-pQCT**|Mohseu Rashid Subah et.al.|[2612.27853](https://arxiv.org/abs/2612.27853)|null|
 |**2026-12-17**|**Beyond Visual Denoising:A Physiology-Grounded Benchmark for Low-Count Dynamic SPECT**|Yifei Zhang et.al.|[2612.27796](https://arxiv.org/abs/2612.27796)|null|
 |**2026-12-17**|**AbdoNet: Integrating 3D Organ Segmentation and 2.5D CNN-RNN Modeling for CT-Based Abdominal Trauma Detection**|Minghao Dai et.al.|[2612.27672](https://arxiv.org/abs/2612.27672)|null|
@@ -1049,6 +1052,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Self-gated free-running 3-D zero-echo-time cardiac MRI in mice**|Antti Aarnio et.al.|[2612.37702](https://arxiv.org/abs/2612.37702)|null|
 |**2026-12-20**|**Continuous Syndrome Forensics for Proactive Image Manipulation Localization and Reconstruction**|Haonan An et.al.|[2612.33163](https://arxiv.org/abs/2612.33163)|null|
 |**2026-12-18**|**Tensor-Based Parametric Channel Estimation for FIM-Aided Doubly-Dispersive MIMO Systems**|André L. F. de Almeida et.al.|[2612.31637](https://arxiv.org/abs/2612.31637)|null|
 |**2026-12-16**|**Projection-domain splatting for accelerating few-spoke radial MRI reconstruction**|Michael Ferraro et.al.|[2612.26326](https://arxiv.org/abs/2612.26326)|null|
@@ -1575,6 +1579,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Roll-JEPA: Compressing the World Without Losing Control**|Fan Yang et.al.|[2612.37438](https://arxiv.org/abs/2612.37438)|null|
+|**2026-12-22**|**FinLean: Towards Autonomous Discovery and Formal Verification of Financial Theories**|Wentao Zhang et.al.|[2612.36966](https://arxiv.org/abs/2612.36966)|null|
+|**2026-12-22**|**Accelerating R3GANs**|Mohamed Elashmouney et.al.|[2612.36603](https://arxiv.org/abs/2612.36603)|null|
+|**2026-12-22**|**Ultrahigh Gain ( $β\approx800$ ) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing**|Shumeng Yan et.al.|[2612.36320](https://arxiv.org/abs/2612.36320)|null|
+|**2026-12-22**|**Scalable Multi-object Tracking with STARS: A Structured Trans-dimensional Rao-Blackwellised Gibbs Sampler**|Qing Li et.al.|[2612.36289](https://arxiv.org/abs/2612.36289)|null|
+|**2026-12-22**|**BTS-Flow:Modeling Multimodal Sequences as Heterogeneous Observations of Continuous Latent Dynamics**|Chunlei Meng et.al.|[2612.36274](https://arxiv.org/abs/2612.36274)|null|
+|**2026-12-21**|**Joint Prediction of H $α$  Line Emission and Continuum Maps for the Nancy Grace Roman Space Telescope via Conditional Generative Adversarial Networks**|Bharath Chowdhary Nagam et.al.|[2612.35838](https://arxiv.org/abs/2612.35838)|null|
+|**2026-12-21**|**Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous materials**|Dominik Drobek et.al.|[2612.35677](https://arxiv.org/abs/2612.35677)|null|
 |**2026-12-21**|**Accelerating Phase Equilibrium Calculations for Multi-Component Polymer Systems with Gradient-Enhanced Active Learning**|Jun-Yang Liu et.al.|[2612.34966](https://arxiv.org/abs/2612.34966)|null|
 |**2026-12-21**|**TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms**|Zhenfeng Gan et.al.|[2612.34900](https://arxiv.org/abs/2612.34900)|null|
 |**2026-12-21**|**PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots**|Yuchen Wang et.al.|[2612.34892](https://arxiv.org/abs/2612.34892)|null|
