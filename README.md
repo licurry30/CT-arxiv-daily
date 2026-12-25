@@ -1,4 +1,4 @@
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 <details>
@@ -15,6 +15,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography**|Fabian Drexel et.al.|[2612.41174](https://arxiv.org/abs/2612.41174)|null|
+|**2026-12-24**|**A Queue-Theoretic Framework for High-Throughput Computed Tomography**|Xiangyu Meng et.al.|[2612.40873](https://arxiv.org/abs/2612.40873)|null|
+|**2026-12-24**|**NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction**|Hao Wang et.al.|[2612.40511](https://arxiv.org/abs/2612.40511)|null|
 |**2026-12-23**|**Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects**|Ashley Koluda et.al.|[2612.39731](https://arxiv.org/abs/2612.39731)|null|
 |**2026-12-23**|**EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS**|Florian Hahlbohm et.al.|[2612.39566](https://arxiv.org/abs/2612.39566)|null|
 |**2026-12-23**|**VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection**|Yusuf Talha Başak et.al.|[2612.39259](https://arxiv.org/abs/2612.39259)|null|
@@ -1058,12 +1061,14 @@
 |**2017-02-23**|**Characterization of the previous normal-dose CT scan induced nonlocal means regularization method for low-dose CT image reconstruction**|Hao Zhang et.al.|[1702.06668](https://arxiv.org/abs/1702.06668)|null|
 |**2018-02-07**|**A deep convolutional neural network using directional wavelets for low-dose X-ray CT reconstruction**|Eunhee Kang et.al.|[1610.09736](https://arxiv.org/abs/1610.09736)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## SVCT
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**A Queue-Theoretic Framework for High-Throughput Computed Tomography**|Xiangyu Meng et.al.|[2612.40873](https://arxiv.org/abs/2612.40873)|null|
+|**2026-12-24**|**NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction**|Hao Wang et.al.|[2612.40511](https://arxiv.org/abs/2612.40511)|null|
 |**2026-12-23**|**FDR Controlled Grouped Variable Selection for High-Dimensional Complex-Valued Data**|Fabian Scheidt et.al.|[2612.39392](https://arxiv.org/abs/2612.39392)|null|
 |**2026-12-22**|**Self-gated free-running 3-D zero-echo-time cardiac MRI in mice**|Antti Aarnio et.al.|[2612.37702](https://arxiv.org/abs/2612.37702)|null|
 |**2026-12-20**|**Continuous Syndrome Forensics for Proactive Image Manipulation Localization and Reconstruction**|Haonan An et.al.|[2612.33163](https://arxiv.org/abs/2612.33163)|null|
@@ -1588,12 +1593,21 @@
 |**2019-09-17**|**Sparse-View X-Ray CT Reconstruction Using  $\ell_1$  Prior with Learned Transform**|Xuehang Zheng et.al.|[1711.00905](https://arxiv.org/abs/1711.00905)|null|
 |**2018-03-29**|**Framing U-Net via Deep Convolutional Framelets: Application to Sparse-view CT**|Yoseob Han et.al.|[1708.08333](https://arxiv.org/abs/1708.08333)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## GAN in CT
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Twisted endoscopy for triality and adjoint lifting from  $\mathrm{GL}_3$ **|Yugo Takanashi et.al.|[2612.41393](https://arxiv.org/abs/2612.41393)|null|
+|**2026-12-24**|**Twisted endoscopy and triality**|Wee Teck Gan et.al.|[2612.41383](https://arxiv.org/abs/2612.41383)|null|
+|**2026-12-24**|**Entropy and unstable dimension of singular hyperbolic chain recurrence classes**|Ming Li et.al.|[2612.40923](https://arxiv.org/abs/2612.40923)|null|
+|**2026-12-22**|**AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis**|Hari Mohan Rai et.al.|[2612.40784](https://arxiv.org/abs/2612.40784)|null|
+|**2026-12-24**|**RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction**|Wang Xiang et.al.|[2612.40614](https://arxiv.org/abs/2612.40614)|null|
+|**2026-12-24**|**How Much Initial Randomness Does Paging Need?**|Ruiqing Yan et.al.|[2612.40597](https://arxiv.org/abs/2612.40597)|null|
+|**2026-12-24**|**GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation**|Jianbo Li et.al.|[2612.40445](https://arxiv.org/abs/2612.40445)|null|
+|**2026-12-23**|**Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space**|Wanshui Gan et.al.|[2612.39846](https://arxiv.org/abs/2612.39846)|null|
+|**2026-12-23**|**From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets**|Xinyu Lian et.al.|[2612.39800](https://arxiv.org/abs/2612.39800)|null|
 |**2026-12-23**|**Testing Circulation-Based Emergent Constraints on Projections of Northern Hemisphere Tropical Cyclone Activity**|Megha Rao et.al.|[2612.39490](https://arxiv.org/abs/2612.39490)|null|
 |**2026-12-23**|**BevGAN: Generative Fisheye Cross-View Transformers**|Rania Benaissa et.al.|[2612.39462](https://arxiv.org/abs/2612.39462)|null|
 |**2026-12-23**|**SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation**|Yi Liu et.al.|[2612.39390](https://arxiv.org/abs/2612.39390)|null|
@@ -3955,7 +3969,7 @@
 |**2017-03-27**|**Recurrent Topic-Transition GAN for Visual Paragraph Generation**|Xiaodan Liang et.al.|[1703.07022](https://arxiv.org/abs/1703.07022)|null|
 |**2017-05-09**|**Style Transfer Generative Adversarial Networks: Learning to Play Chess Differently**|Muthuraman Chidambaram et.al.|[1702.06762](https://arxiv.org/abs/1702.06762)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Diffusion in CT
 
@@ -4003,5 +4017,5 @@
 |**2024-01-30**|**Parallel Diffusion Model-based Sparse-view Cone-beam Breast CT**|Wenjun Xia et.al.|[2303.12861](https://arxiv.org/abs/2303.12861)|null|
 |**2022-11-21**|**Patch-Based Denoising Diffusion Probabilistic Model for Sparse-View CT Reconstruction**|Wenjun Xia et.al.|[2211.10388](https://arxiv.org/abs/2211.10388)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 

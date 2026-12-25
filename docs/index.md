@@ -2,13 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography**|Fabian Drexel et.al.|[2612.41174](https://arxiv.org/abs/2612.41174)|null|
+|**2026-12-24**|**A Queue-Theoretic Framework for High-Throughput Computed Tomography**|Xiangyu Meng et.al.|[2612.40873](https://arxiv.org/abs/2612.40873)|null|
+|**2026-12-24**|**NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction**|Hao Wang et.al.|[2612.40511](https://arxiv.org/abs/2612.40511)|null|
 |**2026-12-23**|**Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects**|Ashley Koluda et.al.|[2612.39731](https://arxiv.org/abs/2612.39731)|null|
 |**2026-12-23**|**EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS**|Florian Hahlbohm et.al.|[2612.39566](https://arxiv.org/abs/2612.39566)|null|
 |**2026-12-23**|**VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection**|Yusuf Talha Başak et.al.|[2612.39259](https://arxiv.org/abs/2612.39259)|null|
@@ -1056,6 +1059,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**A Queue-Theoretic Framework for High-Throughput Computed Tomography**|Xiangyu Meng et.al.|[2612.40873](https://arxiv.org/abs/2612.40873)|null|
+|**2026-12-24**|**NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction**|Hao Wang et.al.|[2612.40511](https://arxiv.org/abs/2612.40511)|null|
 |**2026-12-23**|**FDR Controlled Grouped Variable Selection for High-Dimensional Complex-Valued Data**|Fabian Scheidt et.al.|[2612.39392](https://arxiv.org/abs/2612.39392)|null|
 |**2026-12-22**|**Self-gated free-running 3-D zero-echo-time cardiac MRI in mice**|Antti Aarnio et.al.|[2612.37702](https://arxiv.org/abs/2612.37702)|null|
 |**2026-12-20**|**Continuous Syndrome Forensics for Proactive Image Manipulation Localization and Reconstruction**|Haonan An et.al.|[2612.33163](https://arxiv.org/abs/2612.33163)|null|
@@ -1584,6 +1589,15 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Twisted endoscopy for triality and adjoint lifting from  $\mathrm{GL}_3$ **|Yugo Takanashi et.al.|[2612.41393](https://arxiv.org/abs/2612.41393)|null|
+|**2026-12-24**|**Twisted endoscopy and triality**|Wee Teck Gan et.al.|[2612.41383](https://arxiv.org/abs/2612.41383)|null|
+|**2026-12-24**|**Entropy and unstable dimension of singular hyperbolic chain recurrence classes**|Ming Li et.al.|[2612.40923](https://arxiv.org/abs/2612.40923)|null|
+|**2026-12-22**|**AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis**|Hari Mohan Rai et.al.|[2612.40784](https://arxiv.org/abs/2612.40784)|null|
+|**2026-12-24**|**RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction**|Wang Xiang et.al.|[2612.40614](https://arxiv.org/abs/2612.40614)|null|
+|**2026-12-24**|**How Much Initial Randomness Does Paging Need?**|Ruiqing Yan et.al.|[2612.40597](https://arxiv.org/abs/2612.40597)|null|
+|**2026-12-24**|**GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation**|Jianbo Li et.al.|[2612.40445](https://arxiv.org/abs/2612.40445)|null|
+|**2026-12-23**|**Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space**|Wanshui Gan et.al.|[2612.39846](https://arxiv.org/abs/2612.39846)|null|
+|**2026-12-23**|**From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets**|Xinyu Lian et.al.|[2612.39800](https://arxiv.org/abs/2612.39800)|null|
 |**2026-12-23**|**Testing Circulation-Based Emergent Constraints on Projections of Northern Hemisphere Tropical Cyclone Activity**|Megha Rao et.al.|[2612.39490](https://arxiv.org/abs/2612.39490)|null|
 |**2026-12-23**|**BevGAN: Generative Fisheye Cross-View Transformers**|Rania Benaissa et.al.|[2612.39462](https://arxiv.org/abs/2612.39462)|null|
 |**2026-12-23**|**SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation**|Yi Liu et.al.|[2612.39390](https://arxiv.org/abs/2612.39390)|null|
