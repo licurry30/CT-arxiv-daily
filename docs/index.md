@@ -2,13 +2,21 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.30
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**QUBO-Based Sparse-View Selection for Industrial CT**|Ao Wang et.al.|[2612.46698](https://arxiv.org/abs/2612.46698)|null|
+|**2026-12-29**|**X-Foam: Multi-Energy Computed Tomography with Voronoi Cells**|Janith Senanayaka et.al.|[2612.45742](https://arxiv.org/abs/2612.45742)|null|
+|**2026-12-29**|**MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging**|Jieyun Bai et.al.|[2612.45707](https://arxiv.org/abs/2612.45707)|null|
+|**2026-12-28**|**MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation**|Zhiqin Zhu et.al.|[2612.44859](https://arxiv.org/abs/2612.44859)|null|
+|**2026-12-28**|**Tomographic supervision expands what models learn from chest radiographs**|Hanbin Ko et.al.|[2612.44310](https://arxiv.org/abs/2612.44310)|null|
+|**2026-12-27**|**Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction**|Artem Merinov et.al.|[2612.44019](https://arxiv.org/abs/2612.44019)|null|
+|**2026-12-25**|**Validation of MRI-Free Diffusion Priors for Low-Count Brain PET Image Reconstruction**|Jeremiah Fadugba et.al.|[2612.42095](https://arxiv.org/abs/2612.42095)|null|
+|**2026-12-25**|**Listwise Preference Optimization for Diffusion Model-based Limited-angle CT Reconstruction**|Yu Shi et.al.|[2612.41621](https://arxiv.org/abs/2612.41621)|null|
 |**2026-12-24**|**Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography**|Fabian Drexel et.al.|[2612.41174](https://arxiv.org/abs/2612.41174)|null|
 |**2026-12-24**|**A Queue-Theoretic Framework for High-Throughput Computed Tomography**|Xiangyu Meng et.al.|[2612.40873](https://arxiv.org/abs/2612.40873)|null|
 |**2026-12-24**|**NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction**|Hao Wang et.al.|[2612.40511](https://arxiv.org/abs/2612.40511)|null|
@@ -16,7 +24,7 @@ layout: default
 |**2026-12-23**|**EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS**|Florian Hahlbohm et.al.|[2612.39566](https://arxiv.org/abs/2612.39566)|null|
 |**2026-12-23**|**VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection**|Yusuf Talha Başak et.al.|[2612.39259](https://arxiv.org/abs/2612.39259)|null|
 |**2026-12-23**|**4D-CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats**|Haruki Fukuda et.al.|[2612.38326](https://arxiv.org/abs/2612.38326)|null|
-|**2026-12-22**|**Anatomical--Functional Perforator Correspondence Measurement by Multimodal DIRT--CTA Fusion in DIEP Flap Planning**|Warre Clarys et.al.|[2612.36212](https://arxiv.org/abs/2612.36212)|null|
+|**2026-12-29**|**Anatomical--Functional Perforator Correspondence Measurement by Multimodal DIRT--CTA Fusion in DIEP Flap Planning**|Warre Clarys et.al.|[2612.36212](https://arxiv.org/abs/2612.36212)|null|
 |**2026-12-19**|**A Survey of 3D CT Report Generation: From Volume to Text**|Renjie Liang et.al.|[2612.35529](https://arxiv.org/abs/2612.35529)|null|
 |**2026-12-21**|**AI readers of medical images share more misses with each other than with human readers**|Soroosh Tayebi Arasteh et.al.|[2612.35396](https://arxiv.org/abs/2612.35396)|null|
 |**2026-12-21**|**Mapping Nanodomains with Weak Reflections in Low-Dose 4D-SCED of Organic Solar-Cell Blends by Energy Filtering and Noise-Normalized Methods**|Mingjian Wu et.al.|[2612.34810](https://arxiv.org/abs/2612.34810)|null|
@@ -1059,6 +1067,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**X-Foam: Multi-Energy Computed Tomography with Voronoi Cells**|Janith Senanayaka et.al.|[2612.45742](https://arxiv.org/abs/2612.45742)|null|
+|**2026-12-27**|**Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction**|Artem Merinov et.al.|[2612.44019](https://arxiv.org/abs/2612.44019)|null|
+|**2026-12-26**|**FireForge: a visual, node-based toolbox for deploying online MRI reconstruction and processing pipelines**|Zain Aboobacker et.al.|[2612.43046](https://arxiv.org/abs/2612.43046)|null|
+|**2026-12-25**|**A task-based framework for evaluating low-contrast lesion detectability in simulated wide-cone helical head CT**|Zeyu Yang et.al.|[2612.42375](https://arxiv.org/abs/2612.42375)|null|
+|**2026-12-25**|**Listwise Preference Optimization for Diffusion Model-based Limited-angle CT Reconstruction**|Yu Shi et.al.|[2612.41621](https://arxiv.org/abs/2612.41621)|null|
 |**2026-12-24**|**A Queue-Theoretic Framework for High-Throughput Computed Tomography**|Xiangyu Meng et.al.|[2612.40873](https://arxiv.org/abs/2612.40873)|null|
 |**2026-12-24**|**NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction**|Hao Wang et.al.|[2612.40511](https://arxiv.org/abs/2612.40511)|null|
 |**2026-12-23**|**FDR Controlled Grouped Variable Selection for High-Dimensional Complex-Valued Data**|Fabian Scheidt et.al.|[2612.39392](https://arxiv.org/abs/2612.39392)|null|
@@ -1589,7 +1602,25 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-24**|**Twisted endoscopy for triality and adjoint lifting from  $\mathrm{GL}_3$ **|Yugo Takanashi et.al.|[2612.41393](https://arxiv.org/abs/2612.41393)|null|
+|**2026-12-29**|**DStream: Parallel Speculative Decoding with Streaming Target Features**|Jinwei Gan et.al.|[2612.46599](https://arxiv.org/abs/2612.46599)|null|
+|**2026-12-29**|**Adversarial-Only Super-Resolution Can Be Faithful to the Input**|Dong-Wook Kim et.al.|[2612.45904](https://arxiv.org/abs/2612.45904)|null|
+|**2026-12-29**|**AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement**|Yongyao Duan et.al.|[2612.45715](https://arxiv.org/abs/2612.45715)|null|
+|**2026-12-28**|**What Online Attention Measures and Misses: Evidence from Fresh Produce Markets**|Jiuyi Zheng et.al.|[2612.45059](https://arxiv.org/abs/2612.45059)|null|
+|**2026-12-28**|**Émery generative adversarial networks**|Aleksandar Arandjelović et.al.|[2612.44938](https://arxiv.org/abs/2612.44938)|null|
+|**2026-12-28**|**EvoFX: Evolving Effects for Streaming Video Editing**|Wenyue Li et.al.|[2612.44709](https://arxiv.org/abs/2612.44709)|null|
+|**2026-12-28**|**Tracking individual Kikuchi lines in RHEED during azimuthal rotation of ZnSe**|Lumou Weng et.al.|[2612.44129](https://arxiv.org/abs/2612.44129)|null|
+|**2026-12-28**|**Impact of zero terminal SNR and  $v$ -prediction on conditional 3D diffusion models trained with limited data for dose prediction in intensity-modulated radiotherapy**|Ryohei Okita et.al.|[2612.44102](https://arxiv.org/abs/2612.44102)|null|
+|**2026-12-27**|**Relay Forcing: Real-Time Streaming Video Generation at 1.58 NFE**|Yanzuo Lu et.al.|[2612.43772](https://arxiv.org/abs/2612.43772)|null|
+|**2026-12-27**|**A patch-based adversarial wall model for large-eddy simulation of separated flows**|Takumi Endo et.al.|[2612.43416](https://arxiv.org/abs/2612.43416)|null|
+|**2026-12-27**|**From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI**|Zeyu Guo et.al.|[2612.43411](https://arxiv.org/abs/2612.43411)|null|
+|**2026-12-27**|**Distributional Bayesian Robust Financial Trading with Adversarial Synthetic Market Data**|Simin Li et.al.|[2612.43403](https://arxiv.org/abs/2612.43403)|null|
+|**2026-12-27**|**Failure and instability of generalized Jordan representations for compatible quantum channels**|Kunlin Gan et.al.|[2612.43310](https://arxiv.org/abs/2612.43310)|null|
+|**2026-12-25**|**DSSF: Robust Latent State Construction for JEPA-Based Visual Planning**|Hongda Zhang et.al.|[2612.42044](https://arxiv.org/abs/2612.42044)|null|
+|**2026-12-25**|**FADGS-PSS: Feature Augmentation on Divergent Geodesic Surface in the Pre-Shape Space**|Gan Hu et.al.|[2612.41928](https://arxiv.org/abs/2612.41928)|null|
+|**2026-12-25**|**Recent Advances in Center-Fed Pinching-Antenna Systems for 6G Wireless Networks**|Xu Gan et.al.|[2612.41855](https://arxiv.org/abs/2612.41855)|null|
+|**2026-12-25**|**WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids**|Lingjun Zhao et.al.|[2612.41737](https://arxiv.org/abs/2612.41737)|null|
+|**2026-12-25**|**A First-Principles-Informed Kinetic and Thermodynamic Framework for Atmospheric-Pressure MOVPE of In $x$ Ga ${1-x}$ N**|Masataka Imura et.al.|[2612.41625](https://arxiv.org/abs/2612.41625)|null|
+|**2026-12-29**|**Twisted endoscopy for triality and adjoint lifting from  $\mathrm{GL}_3$ **|Yugo Takanashi et.al.|[2612.41393](https://arxiv.org/abs/2612.41393)|null|
 |**2026-12-24**|**Twisted endoscopy and triality**|Wee Teck Gan et.al.|[2612.41383](https://arxiv.org/abs/2612.41383)|null|
 |**2026-12-24**|**Entropy and unstable dimension of singular hyperbolic chain recurrence classes**|Ming Li et.al.|[2612.40923](https://arxiv.org/abs/2612.40923)|null|
 |**2026-12-22**|**AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis**|Hari Mohan Rai et.al.|[2612.40784](https://arxiv.org/abs/2612.40784)|null|
