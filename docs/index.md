@@ -2,13 +2,17 @@
 layout: default
 ---
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 ## LDCT
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**A Dual-Space Langevin Sampling Framework for Linear Inverse Problems with Nonsmooth Regularization**|Chaofeng Dong et.al.|[2612.48506](https://arxiv.org/abs/2612.48506)|null|
+|**2026-12-30**|**PhantomRF-Cardio: A Physics-Based Framework for Dynamic Cardiac Digital Phantom Modeling and Synchronized RF Data Generation**|Xiaoying Zheng et.al.|[2612.48353](https://arxiv.org/abs/2612.48353)|null|
+|**2026-12-30**|**TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT**|Yujie Liu et.al.|[2612.48302](https://arxiv.org/abs/2612.48302)|null|
+|**2026-12-30**|**Beyond Global Noise Matching: Regional Noise Magnitude in Low-Dose CT Robustness Assessment of Lung Nodule Detection**|Andreea-Denisa Olaru et.al.|[2612.47995](https://arxiv.org/abs/2612.47995)|null|
 |**2026-12-29**|**QUBO-Based Sparse-View Selection for Industrial CT**|Ao Wang et.al.|[2612.46698](https://arxiv.org/abs/2612.46698)|null|
 |**2026-12-29**|**X-Foam: Multi-Energy Computed Tomography with Voronoi Cells**|Janith Senanayaka et.al.|[2612.45742](https://arxiv.org/abs/2612.45742)|null|
 |**2026-12-29**|**MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging**|Jieyun Bai et.al.|[2612.45707](https://arxiv.org/abs/2612.45707)|null|
@@ -1602,6 +1606,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Cache Once, Adapt Loops in Looped Diffusion Language Models**|Qi Lu et.al.|[2612.48709](https://arxiv.org/abs/2612.48709)|null|
+|**2026-12-30**|**Test-Time Morphology Adaptation for Shared Model-Based Control**|Bingsheng Wei et.al.|[2612.48252](https://arxiv.org/abs/2612.48252)|null|
+|**2026-12-30**|**Quantifying numerical uncertainty in lattice thermal conductivity predictions**|Xinglei Zhao et.al.|[2612.47824](https://arxiv.org/abs/2612.47824)|null|
+|**2026-12-30**|**AirDive: Selective Corrections for Frozen Robot Policies**|Ziying Song et.al.|[2612.47757](https://arxiv.org/abs/2612.47757)|null|
+|**2026-12-30**|**Independent Overlap-Aware Sampling on Interval Data**|Kaijie Zhang et.al.|[2612.47525](https://arxiv.org/abs/2612.47525)|null|
+|**2026-12-29**|**Particle mixings in Gaussian white noise background**|Andrea Addazi et.al.|[2612.47390](https://arxiv.org/abs/2612.47390)|null|
+|**2026-12-27**|**Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System**|Wenxi Gan et.al.|[2612.47318](https://arxiv.org/abs/2612.47318)|null|
 |**2026-12-29**|**DStream: Parallel Speculative Decoding with Streaming Target Features**|Jinwei Gan et.al.|[2612.46599](https://arxiv.org/abs/2612.46599)|null|
 |**2026-12-29**|**Adversarial-Only Super-Resolution Can Be Faithful to the Input**|Dong-Wook Kim et.al.|[2612.45904](https://arxiv.org/abs/2612.45904)|null|
 |**2026-12-29**|**AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement**|Yongyao Duan et.al.|[2612.45715](https://arxiv.org/abs/2612.45715)|null|
