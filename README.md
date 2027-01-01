@@ -1,4 +1,4 @@
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > This page is forked from [here](https://github.com/liutaocode/TTS-arxiv-daily)
 
 <details>
@@ -15,6 +15,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)**|Zibing Wang et.al.|[2612.51173](https://arxiv.org/abs/2612.51173)|null|
+|**2026-12-31**|**A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels**|César Acebes et.al.|[2612.50256](https://arxiv.org/abs/2612.50256)|null|
+|**2026-12-31**|**Enabling Photon Minibeam Radiation Therapy on a Modern Clinical Linear Accelerator: Technical Development and Dosimetric Characterization**|Xingyu Lu et.al.|[2612.49680](https://arxiv.org/abs/2612.49680)|null|
 |**2026-12-30**|**A Dual-Space Langevin Sampling Framework for Linear Inverse Problems with Nonsmooth Regularization**|Chaofeng Dong et.al.|[2612.48506](https://arxiv.org/abs/2612.48506)|null|
 |**2026-12-30**|**PhantomRF-Cardio: A Physics-Based Framework for Dynamic Cardiac Digital Phantom Modeling and Synchronized RF Data Generation**|Xiaoying Zheng et.al.|[2612.48353](https://arxiv.org/abs/2612.48353)|null|
 |**2026-12-30**|**TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT**|Yujie Liu et.al.|[2612.48302](https://arxiv.org/abs/2612.48302)|null|
@@ -1073,7 +1076,7 @@
 |**2017-02-23**|**Characterization of the previous normal-dose CT scan induced nonlocal means regularization method for low-dose CT image reconstruction**|Hao Zhang et.al.|[1702.06668](https://arxiv.org/abs/1702.06668)|null|
 |**2018-02-07**|**A deep convolutional neural network using directional wavelets for low-dose X-ray CT reconstruction**|Eunhee Kang et.al.|[1610.09736](https://arxiv.org/abs/1610.09736)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## SVCT
 
@@ -1610,14 +1613,20 @@
 |**2019-09-17**|**Sparse-View X-Ray CT Reconstruction Using  $\ell_1$  Prior with Learned Transform**|Xuehang Zheng et.al.|[1711.00905](https://arxiv.org/abs/1711.00905)|null|
 |**2018-03-29**|**Framing U-Net via Deep Convolutional Framelets: Application to Sparse-view CT**|Yoseob Han et.al.|[1708.08333](https://arxiv.org/abs/1708.08333)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## GAN in CT
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**High-dimensional Bayesian Inversion with Black-box Simulators**|Dhruv V. Patel et.al.|[2612.51164](https://arxiv.org/abs/2612.51164)|null|
+|**2026-12-31**|**SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions**|Fang Niu et.al.|[2612.50907](https://arxiv.org/abs/2612.50907)|null|
+|**2026-12-31**|**SWE-Unship: When Passing Tests Should Fail**|Leqi Zheng et.al.|[2612.50871](https://arxiv.org/abs/2612.50871)|null|
+|**2026-12-31**|**Phonon mean free path spectra of thermal conductivity of GaN and AlN measured by broad-band frequency-domain thermoreflectance**|Yan Li et.al.|[2612.50763](https://arxiv.org/abs/2612.50763)|null|
+|**2026-12-31**|**Relativistic dynamics of the sliding ferroelectric domain wall**|Yubai Shi et.al.|[2612.49917](https://arxiv.org/abs/2612.49917)|null|
+|**2026-12-30**|**The Value of Feedback in Measuring Model Regressions**|Xinche Zhang et.al.|[2612.49212](https://arxiv.org/abs/2612.49212)|null|
 |**2026-12-30**|**Cache Once, Adapt Loops in Looped Diffusion Language Models**|Qi Lu et.al.|[2612.48709](https://arxiv.org/abs/2612.48709)|null|
-|**2026-12-30**|**Test-Time Morphology Adaptation for Shared Model-Based Control**|Bingsheng Wei et.al.|[2612.48252](https://arxiv.org/abs/2612.48252)|null|
+|**2026-12-31**|**Test-Time Morphology Adaptation for Shared Model-Based Control**|Bingsheng Wei et.al.|[2612.48252](https://arxiv.org/abs/2612.48252)|null|
 |**2026-12-30**|**Quantifying numerical uncertainty in lattice thermal conductivity predictions**|Xinglei Zhao et.al.|[2612.47824](https://arxiv.org/abs/2612.47824)|null|
 |**2026-12-30**|**AirDive: Selective Corrections for Frozen Robot Policies**|Ziying Song et.al.|[2612.47757](https://arxiv.org/abs/2612.47757)|null|
 |**2026-12-30**|**Independent Overlap-Aware Sampling on Interval Data**|Kaijie Zhang et.al.|[2612.47525](https://arxiv.org/abs/2612.47525)|null|
@@ -4011,7 +4020,7 @@
 |**2017-03-27**|**Recurrent Topic-Transition GAN for Visual Paragraph Generation**|Xiaodan Liang et.al.|[1703.07022](https://arxiv.org/abs/1703.07022)|null|
 |**2017-05-09**|**Style Transfer Generative Adversarial Networks: Learning to Play Chess Differently**|Muthuraman Chidambaram et.al.|[1702.06762](https://arxiv.org/abs/1702.06762)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## Diffusion in CT
 
@@ -4059,5 +4068,5 @@
 |**2024-01-30**|**Parallel Diffusion Model-based Sparse-view Cone-beam Breast CT**|Wenjun Xia et.al.|[2303.12861](https://arxiv.org/abs/2303.12861)|null|
 |**2022-11-21**|**Patch-Based Denoising Diffusion Probabilistic Model for Sparse-View CT Reconstruction**|Wenjun Xia et.al.|[2211.10388](https://arxiv.org/abs/2211.10388)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
